@@ -7,11 +7,11 @@
     <meta name="theme-color" content="#060607">
     <meta name="apple-mobile-web-app-capable" content="yes">
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-    <meta name="apple-mobile-web-app-title" content="Karate Academy">
+    <meta name="apple-mobile-web-app-title" content="Dojo System">
     <meta name="mobile-web-app-capable" content="yes">
     <meta name="format-detection" content="telephone=no">
     <meta name="msapplication-TileColor" content="#060607">
-    <meta name="description" content="Sistema de gestão para CT - Dojo Systems">
+    <meta name="description" content="Sistema de gestão para CT - IDESystems Tecnologia">
 
     <!-- Apple Touch Icons (PWA iOS) -->
     <link rel="apple-touch-icon" sizes="180x180" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 180 180'%3E%3Crect width='180' height='180' rx='36' fill='%2308080a'/%3E%3Ccircle cx='90' cy='90' r='70' fill='none' stroke='%23d4a829' stroke-width='6'/%3E%3Ctext x='90' y='108' font-size='72' text-anchor='middle' fill='%23d4a829'%3E🥋%3C/text%3E%3C/svg%3E">
@@ -19,7 +19,7 @@
     <!-- Web App Manifest (inline via blob para funcionar no GAS) -->
     <link rel="manifest" id="pwaManifest">
 
-    <title>Karate Academy</title>
+    <title>Dojo System</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -241,7 +241,7 @@
             z-index: 0;
         }
 
-        /* Karate Academy — grain texture */
+        /* Kimono-weave grain — subtle presença BJJ */
         body::after {
             content: '';
             position: fixed;
@@ -1695,7 +1695,7 @@
         .evo-tl-event.faixa::before,
         .evo-tl-event.nivel::before   { border-color: #8b5cf6; background: rgba(139,92,246,0.2); }
         /* Cores por faixa específica */
-        .evo-tl-event[data-faixa="Vermelha"]::before { border-color: #EF4444; background: rgba(239,68,68,0.2); }
+        .evo-tl-event[data-faixa="Azul"]::before   { border-color: #3B82F6; background: rgba(59,130,246,0.2); }
         .evo-tl-event[data-faixa="Roxa"]::before   { border-color: #8B5CF6; background: rgba(139,92,246,0.2); }
         .evo-tl-event[data-faixa="Marrom"]::before { border-color: #92400E; background: rgba(146,64,14,0.25); }
         .evo-tl-event[data-faixa="Preta"]::before  { border-color: #94A3B8; background: rgba(148,163,184,0.15); }
@@ -2376,7 +2376,7 @@
         .eng-context-title { font-size: 9px; font-weight: 800; color: #A855F7; text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 4px; }
         .eng-context-phrase { font-size: 12px; color: var(--text-1); line-height: 1.5; }
         .eng-context-trad { font-size: 11px; color: var(--text-3); font-style: italic; margin-top: 2px; }
-        /* Manual Karatê */
+        /* Manual IBJJF */
         .manual-search-box { position: relative; margin-bottom: 10px; }
         .manual-search-icon { position: absolute; left: 12px; top: 50%; transform: translateY(-50%); font-size: 14px; }
         .manual-search-box input { width: 100%; padding: 11px 36px 11px 38px; background: var(--bg-elevated); border: 1.5px solid var(--border); border-radius: 12px; font-size: 13px; color: var(--text-1); outline: none; box-sizing: border-box; }
@@ -2578,15 +2578,15 @@
             box-shadow: 0 4px 20px rgba(201,162,58,0.25);
         }
 
-        /* ===== ROADMAP KARATÊ ===== */
-        .roadmap-karate {
+        /* ===== IBJJF ROADMAP ===== */
+        .ibjjf-roadmap {
             background: var(--bg-card);
             border: 1px solid var(--border);
             border-radius: var(--radius-lg);
             padding: 20px 16px;
         }
 
-        .roadmap-title {
+        .ibjjf-title {
             font-family: 'Inter', sans-serif;
             font-size: 13px;
             font-weight: 700;
@@ -2596,14 +2596,14 @@
             margin-bottom: 6px;
         }
 
-        .roadmap-subtitle {
+        .ibjjf-subtitle {
             font-size: 11px;
             color: var(--text-3);
             margin-bottom: 16px;
         }
 
         /* Legend row */
-        .roadmap-legend {
+        .ibjjf-legend {
             display: -webkit-box;
             display: -webkit-flex;
             display: flex;
@@ -2613,7 +2613,7 @@
             gap: 0;
         }
 
-        .roadmap-legend-item {
+        .ibjjf-legend-item {
             display: -webkit-box;
             display: -webkit-flex;
             display: flex;
@@ -2626,7 +2626,7 @@
             margin-bottom: 4px;
         }
 
-        .roadmap-legend-dot {
+        .ibjjf-legend-dot {
             width: 10px;
             height: 10px;
             border-radius: 50%;
@@ -2635,18 +2635,18 @@
             flex-shrink: 0;
         }
 
-        .roadmap-legend-dot.past { background: var(--accent); opacity: 0.6; }
-        .roadmap-legend-dot.current { background: var(--accent); box-shadow: 0 0 6px rgba(201,162,58,0.35); }
-        .roadmap-legend-dot.next { border: 2px solid var(--accent); background: transparent; }
-        .roadmap-legend-dot.future { border: 1.5px dashed var(--text-3); background: transparent; opacity: 0.5; }
+        .ibjjf-legend-dot.past { background: var(--accent); opacity: 0.6; }
+        .ibjjf-legend-dot.current { background: var(--accent); box-shadow: 0 0 6px rgba(201,162,58,0.35); }
+        .ibjjf-legend-dot.next { border: 2px solid var(--accent); background: transparent; }
+        .ibjjf-legend-dot.future { border: 1.5px dashed var(--text-3); background: transparent; opacity: 0.5; }
 
         /* Vertical track */
-        .roadmap-track {
+        .ibjjf-track {
             position: relative;
             padding-left: 32px;
         }
 
-        .roadmap-track::before {
+        .ibjjf-track::before {
             content: '';
             position: absolute;
             left: 11px;
@@ -2657,7 +2657,7 @@
             border-radius: 2px;
         }
 
-        .roadmap-track-fill {
+        .ibjjf-track-fill {
             position: absolute;
             left: 11px;
             top: 0;
@@ -2669,7 +2669,7 @@
         }
 
         /* Belt node */
-        .roadmap-node {
+        .ibjjf-node {
             position: relative;
             margin-bottom: 4px;
             padding: 10px 12px;
@@ -2678,10 +2678,10 @@
             transition: all 0.3s ease;
         }
 
-        .roadmap-node:last-child { margin-bottom: 0; }
+        .ibjjf-node:last-child { margin-bottom: 0; }
 
         /* Dot on left */
-        .roadmap-node::before {
+        .ibjjf-node::before {
             content: '';
             position: absolute;
             left: -27px;
@@ -2697,22 +2697,22 @@
         }
 
         /* States */
-        .roadmap-node.completed::before {
+        .ibjjf-node.completed::before {
             background: var(--accent);
             border-color: var(--accent);
             opacity: 0.7;
         }
 
-        .roadmap-node.completed {
+        .ibjjf-node.completed {
             opacity: 0.55;
         }
 
-        .roadmap-node.current {
+        .ibjjf-node.current {
             background: rgba(201,162,58,0.06);
             border: 1.5px solid var(--border-accent);
         }
 
-        .roadmap-node.current::before {
+        .ibjjf-node.current::before {
             background: var(--accent);
             border-color: var(--gold-light);
             width: 15px;
@@ -2721,28 +2721,28 @@
             box-shadow: 0 0 12px rgba(201,162,58,0.35);
         }
 
-        .roadmap-node.next {
+        .ibjjf-node.next {
             background: rgba(201,162,58,0.03);
             border: 1px dashed var(--border-accent);
         }
 
-        .roadmap-node.next::before {
+        .ibjjf-node.next::before {
             border-color: var(--accent);
             border-style: dashed;
             background: transparent;
         }
 
-        .roadmap-node.future {
+        .ibjjf-node.future {
             opacity: 0.35;
         }
 
-        .roadmap-node.future::before {
+        .ibjjf-node.future::before {
             border-style: dashed;
             opacity: 0.5;
         }
 
         /* Node inner layout */
-        .roadmap-node-inner {
+        .ibjjf-node-inner {
             display: -webkit-box;
             display: -webkit-flex;
             display: flex;
@@ -2752,7 +2752,7 @@
         }
 
         /* Belt color band */
-        .roadmap-belt-band {
+        .ibjjf-belt-band {
             width: 36px;
             height: 10px;
             border-radius: 3px;
@@ -2764,7 +2764,7 @@
         }
 
         /* Belt stripe indicator */
-        .roadmap-belt-band .stripe {
+        .ibjjf-belt-band .stripe {
             position: absolute;
             right: 2px;
             top: 0;
@@ -2773,7 +2773,7 @@
             background: #111;
         }
 
-        .roadmap-belt-band .stripe-inner {
+        .ibjjf-belt-band .stripe-inner {
             position: absolute;
             top: 1px;
             bottom: 1px;
@@ -2781,34 +2781,34 @@
         }
 
         /* Belt colors */
-        .roadmap-belt-band.branca { background: linear-gradient(90deg, #e8e8e8, #f5f5f5); }
-        .roadmap-belt-band.azul { background: linear-gradient(90deg, #1565C0, #2196F3); }
-        .roadmap-belt-band.roxa { background: linear-gradient(90deg, #6A1B9A, #9C27B0); }
-        .roadmap-belt-band.marrom { background: linear-gradient(90deg, #5D4037, #8D6E63); }
-        .roadmap-belt-band.preta { background: linear-gradient(90deg, #1a1a1a, #424242); }
+        .ibjjf-belt-band.branca { background: linear-gradient(90deg, #e8e8e8, #f5f5f5); }
+        .ibjjf-belt-band.azul { background: linear-gradient(90deg, #1565C0, #2196F3); }
+        .ibjjf-belt-band.roxa { background: linear-gradient(90deg, #6A1B9A, #9C27B0); }
+        .ibjjf-belt-band.marrom { background: linear-gradient(90deg, #5D4037, #8D6E63); }
+        .ibjjf-belt-band.preta { background: linear-gradient(90deg, #1a1a1a, #424242); }
         /* Kids belt bands */
-        .roadmap-belt-band.cinza-b  { background: linear-gradient(90deg, #9e9e9e, #f5f5f5); }
-        .roadmap-belt-band.cinza    { background: linear-gradient(90deg, #9e9e9e, #bdbdbd); }
-        .roadmap-belt-band.cinza-p  { background: linear-gradient(90deg, #9e9e9e, #424242); }
-        .roadmap-belt-band.amarela-b { background: linear-gradient(90deg, #fdd835, #f5f5f5); }
-        .roadmap-belt-band.amarela  { background: linear-gradient(90deg, #fdd835, #fbc02d); }
-        .roadmap-belt-band.amarela-p { background: linear-gradient(90deg, #fdd835, #424242); }
-        .roadmap-belt-band.laranja-b { background: linear-gradient(90deg, #fb8c00, #f5f5f5); }
-        .roadmap-belt-band.laranja  { background: linear-gradient(90deg, #fb8c00, #f57c00); }
-        .roadmap-belt-band.laranja-p { background: linear-gradient(90deg, #fb8c00, #424242); }
-        .roadmap-belt-band.verde-b  { background: linear-gradient(90deg, #43a047, #f5f5f5); }
-        .roadmap-belt-band.verde    { background: linear-gradient(90deg, #43a047, #66bb6a); }
-        .roadmap-belt-band.verde-p  { background: linear-gradient(90deg, #43a047, #424242); }
+        .ibjjf-belt-band.cinza-b  { background: linear-gradient(90deg, #9e9e9e, #f5f5f5); }
+        .ibjjf-belt-band.cinza    { background: linear-gradient(90deg, #9e9e9e, #bdbdbd); }
+        .ibjjf-belt-band.cinza-p  { background: linear-gradient(90deg, #9e9e9e, #424242); }
+        .ibjjf-belt-band.amarela-b { background: linear-gradient(90deg, #fdd835, #f5f5f5); }
+        .ibjjf-belt-band.amarela  { background: linear-gradient(90deg, #fdd835, #fbc02d); }
+        .ibjjf-belt-band.amarela-p { background: linear-gradient(90deg, #fdd835, #424242); }
+        .ibjjf-belt-band.laranja-b { background: linear-gradient(90deg, #fb8c00, #f5f5f5); }
+        .ibjjf-belt-band.laranja  { background: linear-gradient(90deg, #fb8c00, #f57c00); }
+        .ibjjf-belt-band.laranja-p { background: linear-gradient(90deg, #fb8c00, #424242); }
+        .ibjjf-belt-band.verde-b  { background: linear-gradient(90deg, #43a047, #f5f5f5); }
+        .ibjjf-belt-band.verde    { background: linear-gradient(90deg, #43a047, #66bb6a); }
+        .ibjjf-belt-band.verde-p  { background: linear-gradient(90deg, #43a047, #424242); }
 
         /* Belt info */
-        .roadmap-belt-info {
+        .ibjjf-belt-info {
             -webkit-box-flex: 1;
             -webkit-flex: 1;
             flex: 1;
             min-width: 0;
         }
 
-        .roadmap-belt-name {
+        .ibjjf-belt-name {
             font-family: 'Inter', sans-serif;
             font-size: 12px;
             font-weight: 700;
@@ -2816,20 +2816,20 @@
             line-height: 1.2;
         }
 
-        .roadmap-node.completed .roadmap-belt-name { color: var(--text-2); }
-        .roadmap-node.current .roadmap-belt-name { color: var(--accent); }
-        .roadmap-node.future .roadmap-belt-name { color: var(--text-3); }
+        .ibjjf-node.completed .ibjjf-belt-name { color: var(--text-2); }
+        .ibjjf-node.current .ibjjf-belt-name { color: var(--accent); }
+        .ibjjf-node.future .ibjjf-belt-name { color: var(--text-3); }
 
-        .roadmap-belt-meta {
+        .ibjjf-belt-meta {
             font-size: 10px;
             color: var(--text-3);
             margin-top: 1px;
         }
 
-        .roadmap-node.current .roadmap-belt-meta { color: var(--text-2); }
+        .ibjjf-node.current .ibjjf-belt-meta { color: var(--text-2); }
 
         /* Right side badges */
-        .roadmap-belt-badges {
+        .ibjjf-belt-badges {
             display: -webkit-box;
             display: -webkit-flex;
             display: flex;
@@ -2842,13 +2842,13 @@
         }
 
         /* Grau dots */
-        .roadmap-grau-dots {
+        .ibjjf-grau-dots {
             display: -webkit-box;
             display: -webkit-flex;
             display: flex;
         }
 
-        .roadmap-grau-dot {
+        .ibjjf-grau-dot {
             width: 6px;
             height: 6px;
             border-radius: 50%;
@@ -2857,13 +2857,13 @@
             border: 1px solid var(--text-3);
         }
 
-        .roadmap-grau-dot.filled {
+        .ibjjf-grau-dot.filled {
             background: var(--accent);
             border-color: var(--accent);
         }
 
         /* Status tag on right */
-        .roadmap-status-tag {
+        .ibjjf-status-tag {
             font-family: 'Inter', sans-serif;
             font-size: 9px;
             font-weight: 700;
@@ -2874,32 +2874,32 @@
             white-space: nowrap;
         }
 
-        .roadmap-status-tag.here {
+        .ibjjf-status-tag.here {
             background: rgba(201,162,58,0.12);
             color: var(--accent);
             border: 1px solid var(--border-accent);
         }
 
-        .roadmap-status-tag.goal {
+        .ibjjf-status-tag.goal {
             background: transparent;
             color: var(--text-2);
             border: 1px dashed var(--border-accent);
         }
 
-        .roadmap-status-tag.done {
+        .ibjjf-status-tag.done {
             color: var(--text-3);
             font-size: 12px;
         }
 
         /* Progress summary below roadmap */
-        .roadmap-summary {
+        .ibjjf-summary {
             margin-top: 16px;
             padding: 14px;
             background: var(--bg-elevated);
             border-radius: var(--radius-sm);
         }
 
-        .roadmap-summary-row {
+        .ibjjf-summary-row {
             display: -webkit-box;
             display: -webkit-flex;
             display: flex;
@@ -2912,27 +2912,27 @@
             margin-bottom: 8px;
         }
 
-        .roadmap-summary-label {
+        .ibjjf-summary-label {
             font-size: 12px;
             font-weight: 600;
             color: var(--text-2);
         }
 
-        .roadmap-summary-val {
+        .ibjjf-summary-val {
             font-family: 'Inter', sans-serif;
             font-size: 14px;
             font-weight: 800;
             color: var(--accent);
         }
 
-        .roadmap-summary-bar-bg {
+        .ibjjf-summary-bar-bg {
             height: 6px;
             background: var(--bg-deep);
             border-radius: 3px;
             overflow: hidden;
         }
 
-        .roadmap-summary-bar-fill {
+        .ibjjf-summary-bar-fill {
             height: 100%;
             background: linear-gradient(90deg, var(--accent), var(--gold-light));
             border-radius: 3px;
@@ -3445,31 +3445,6 @@
             --adm-gold:      #C9A23A;
             --adm-gold-dim:  rgba(201,162,58,0.10);
         }
-
-.sis-subtab-nav {
-            display: flex; background: var(--adm-bg-elevated);
-            border-radius: 12px 12px 0 0; border-bottom: 1px solid var(--adm-border);
-            overflow: hidden;
-        }
-        .sis-subtab-btn {
-            flex: 1; padding: 11px 6px;
-            background: transparent; border: none;
-            color: var(--adm-text-3); font-size: 11px;
-            font-weight: 700; cursor: pointer;
-            transition: all 0.18s;
-            display: flex; flex-direction: column;
-            align-items: center; gap: 3px;
-            border-right: 1px solid var(--adm-border);
-        }
-        .sis-subtab-btn:last-child { border-right: none; }
-        .sis-subtab-btn .sis-stab-icon { font-size: 16px; }
-        .sis-subtab-btn.active {
-            background: rgba(201,162,58,0.10);
-            color: var(--adm-primary);
-            border-bottom: 2px solid var(--adm-primary);
-        }
-        .sis-subtab-panel { display: none !important; }
-        .sis-subtab-panel.active { display: block !important; }
 
         /* Admin screen — Dojo System theme */
         #adminScreen {
@@ -7478,28 +7453,28 @@ textarea:focus {
 
                         <button class="evo-exam-btn disabled" id="evoExamBtn" data-module="exame" disabled>🔒 Critérios pendentes · Aprovação do professor</button>
 
-                        <div class="roadmap-roadmap">
-                            <div class="roadmap-title" id="ibjjfTitle">🎓 Sistema de Graduação</div>
-                            <div class="roadmap-subtitle" id="ibjjfSubtitle">Seu caminho da Faixa Branca até a Faixa Preta</div>
+                        <div class="ibjjf-roadmap">
+                            <div class="ibjjf-title" id="ibjjfTitle">🎓 Sistema de Graduação</div>
+                            <div class="ibjjf-subtitle" id="ibjjfSubtitle">Seu caminho da Faixa Branca até a Faixa Preta</div>
 
-                            <div class="roadmap-legend">
-                                <div class="roadmap-legend-item"><div class="roadmap-legend-dot past"></div>Concluída</div>
-                                <div class="roadmap-legend-item"><div class="roadmap-legend-dot current"></div>Atual</div>
-                                <div class="roadmap-legend-item"><div class="roadmap-legend-dot next"></div>Próxima</div>
-                                <div class="roadmap-legend-item"><div class="roadmap-legend-dot future"></div>Futuro</div>
+                            <div class="ibjjf-legend">
+                                <div class="ibjjf-legend-item"><div class="ibjjf-legend-dot past"></div>Concluída</div>
+                                <div class="ibjjf-legend-item"><div class="ibjjf-legend-dot current"></div>Atual</div>
+                                <div class="ibjjf-legend-item"><div class="ibjjf-legend-dot next"></div>Próxima</div>
+                                <div class="ibjjf-legend-item"><div class="ibjjf-legend-dot future"></div>Futuro</div>
                             </div>
 
-                            <div class="roadmap-track" id="ibjjfTrack">
-                                <div class="roadmap-track-fill" id="ibjjfTrackFill" style="height:0%"></div>
+                            <div class="ibjjf-track" id="ibjjfTrack">
+                                <div class="ibjjf-track-fill" id="ibjjfTrackFill" style="height:0%"></div>
                             </div>
 
-                            <div class="roadmap-summary">
-                                <div class="roadmap-summary-row">
-                                    <div class="roadmap-summary-label">Progresso Geral</div>
-                                    <div class="roadmap-summary-val" id="ibjjfOverallPct">0%</div>
+                            <div class="ibjjf-summary">
+                                <div class="ibjjf-summary-row">
+                                    <div class="ibjjf-summary-label">Progresso Geral</div>
+                                    <div class="ibjjf-summary-val" id="ibjjfOverallPct">0%</div>
                                 </div>
-                                <div class="roadmap-summary-bar-bg">
-                                    <div class="roadmap-summary-bar-fill" id="ibjjfOverallFill" style="width:0%"></div>
+                                <div class="ibjjf-summary-bar-bg">
+                                    <div class="ibjjf-summary-bar-fill" id="ibjjfOverallFill" style="width:0%"></div>
                                 </div>
                             </div>
                         </div>
@@ -9094,24 +9069,9 @@ textarea:focus {
             <div id="adm-sistema" class="adm-tab">
                 <div class="admin-container">
                     <div class="adm-page-title">
-                        <h2>Sistema &amp; Manutencao</h2>
-                        <p>Saude do sistema, configuracoes e perfil</p>
+                        <h2>Sistema & Manutenção</h2>
+                        <p>Saúde do sistema, configurações e perfil</p>
                     </div>
-
-                    <!-- Sub-tab nav: Sistema | Assinatura -->
-                    <div class="sis-subtab-nav" id="sisStsNav">
-                        <button class="sis-subtab-btn active" id="sisBtnSistema"
-                            onclick="sisSwitchTab('sistema')">
-                            <span class="sis-stab-icon">&#x1F527;</span>Sistema
-                        </button>
-                        <button class="sis-subtab-btn" id="sisBtnAssinante"
-                            onclick="sisSwitchTab('assinante')">
-                            <span class="sis-stab-icon">&#x1F4B3;</span>Assinatura
-                        </button>
-                    </div>
-
-                    <!-- SUB-TAB: SISTEMA -->
-                    <div class="sis-subtab-panel active" id="sis-panel-sistema">
 
                     <!-- QR CODE CHECK-IN -->
                     <div class="admin-section">
@@ -9557,451 +9517,7 @@ textarea:focus {
                         <button class="btn btn-primary" onclick="adminChangePassword()">🔑 Alterar Senha</button>
                     </div>
 
-                    
-<!-- ABOUT / VERSÃO -->
-                    <!-- LOGO DO CT -->
-                    <div style="text-align:center;padding:14px 0;border-bottom:1px solid var(--adm-border);margin-bottom:16px;">
-                        <div style="font-size:10px;font-weight:700;color:var(--adm-text-3);text-transform:uppercase;letter-spacing:.5px;margin-bottom:10px;">🖼️ Logo do CT</div>
-                        <img id="adminLogoPreview" src="" style="width:72px;height:72px;border-radius:50%;object-fit:cover;border:2px solid rgba(201,162,58,0.3);margin-bottom:10px;display:none;">
-                        <div style="display:flex;gap:8px;justify-content:center;">
-                            <button onclick="adminAberturaLogo()" style="padding:7px 14px;background:rgba(201,162,58,0.1);color:var(--adm-primary);border:1px solid rgba(201,162,58,0.25);border-radius:8px;font-size:11px;font-weight:700;cursor:pointer;">📁 Trocar logo</button>
-                            <button onclick="resetarLogo();document.getElementById('adminLogoPreview').src="https://levissilva83.github.io/img/logo-ct.png";" style="padding:7px 14px;background:transparent;color:var(--adm-text-3);border:1px solid var(--adm-border);border-radius:8px;font-size:11px;font-weight:700;cursor:pointer;">↺ Padrão</button>
-                        </div>
-                        <div style="font-size:9px;color:var(--adm-text-3);margin-top:6px;">Clique no logo no topo para trocar · PNG/JPG até 2MB</div>
-                    </div>
-
-                    <!-- ABOUT -->
-                    <div style="text-align:center;padding:16px 0 14px;border-bottom:1px solid var(--adm-border);margin-bottom:20px;">
-                        <div style="font-size:13px;font-weight:800;color:var(--adm-text-1);letter-spacing:.4px;">Karate Academy</div>
-                        <div style="font-size:11px;color:var(--adm-text-3);margin-top:5px;">Versão <strong id="ctm-about-version" style="color:var(--adm-text-2);">—</strong></div>
-                        <div style="font-size:10px;color:var(--adm-text-3);margin-top:4px;">© <span id="ctm-about-year">2025</span> Dojo Systems. Todos os direitos reservados.</div>
-                    </div>
-                    <script>(function(){
-                        var b=typeof DOJO_VERSION!=='undefined'?DOJO_VERSION:'—';
-                        var v=document.getElementById('ctm-about-version');
-                        var y=document.getElementById('ctm-about-year');
-                        if(v) v.textContent=b;
-                        if(y) y.textContent=new Date().getFullYear();
-                    })();</script>
-
-                    
-                    </div><!-- /sis-panel-sistema -->
-
-                    <!-- ════ SUB-TAB: CENTRAL DO ASSINANTE ════ -->
-                    <div class="sis-subtab-panel" id="sis-panel-assinante">
-
-<!-- ═══ SENTINEL DIVS (required by JS) ═══ -->
-<div id="asnBloqueio" style="display:none;"></div>
-<div id="asnConteudo">
-
-  <!-- ─── LOADING ─────────────────────────── -->
-  <div id="asnLoading" class="asn-loading">
-    <span class="asn-loading-icon">&#9203;</span>
-    <div id="asnLoadingMsg" class="asn-loading-msg">Carregando...</div>
-  </div>
-
-  <!-- ─── MSG GLOBAL ──────────────────────── -->
-  <div id="asnMsgGlobal" class="asn-msg-global"></div>
-
-  <div class="asn-wrap">
-
-    <!-- ══════════════════════════════════════
-         ESTADO: ASSINATURA ATIVA
-    ══════════════════════════════════════ -->
-    <div id="asnStatusCard" style="display:none;" class="asn-animate">
-      <div class="asn-wrap" style="padding-top:24px;">
-
-        <!-- Hero mini para ativo -->
-        <div style="text-align:center;padding:24px 20px 20px;">
-          <div class="asn-hero-badge">&#10003;&nbsp; Plano Ativo</div>
-          <div class="asn-hero-title" style="font-size:20px;">Você está no controle</div>
-          <div class="asn-hero-sub" style="font-size:13px;">Seu CT está protegido e funcionando.</div>
-        </div>
-
-        <div class="asn-status-wrap">
-          <div class="asn-status-banner">
-            <div class="asn-status-top">
-              <div class="asn-status-icon">&#128179;</div>
-              <div>
-                <div class="asn-status-title">Assinatura Ativa</div>
-                <span id="asnStatusBadge" class="asn-status-badge"></span>
-              </div>
-            </div>
-            <div class="asn-status-grid">
-              <div class="asn-status-cell">
-                <div class="asn-status-cell-label">Plano</div>
-                <div id="asnNomePlano" class="asn-status-cell-val gold"></div>
-                <div id="asnValorPlano" class="asn-status-cell-sub"></div>
-              </div>
-              <div class="asn-status-cell">
-                <div class="asn-status-cell-label">Próxima cobrança</div>
-                <div id="asnProximaCobranca" class="asn-status-cell-val"></div>
-                <div id="asnSubId" class="asn-status-cell-sub"></div>
-              </div>
-            </div>
-            <div class="asn-status-actions">
-              <button onclick="asnAbrirTrocarPlano()" class="asn-btn-outline asn-btn-gold">&#128260; Trocar Plano</button>
-              <button onclick="asnConfirmarCancelar()" class="asn-btn-outline asn-btn-danger">&#10005; Cancelar</button>
-            </div>
-          </div>
-        </div>
-
-        <!-- Trocar plano panel -->
-        <div id="asnTrocarPlanoPanel" class="asn-swap-panel">
-          <div class="asn-swap-header">
-            <div class="asn-swap-title">&#128260; Trocar Plano</div>
-            <button onclick="asnFecharTrocarPlano()" class="asn-btn-close">&#10005;</button>
-          </div>
-          <div id="asnListaTrocarPlanos"></div>
-          <div id="asnTrocarMsg" class="asn-swap-msg"></div>
-          <button id="asnBtnConfirmarTroca" onclick="asnConfirmarTroca()" disabled
-            class="asn-btn-cta" style="opacity:0.4;cursor:not-allowed;">
-            Confirmar Troca
-          </button>
-        </div>
-
-        <!-- ── HISTÓRICO DE PAGAMENTOS ─────────────────────────── -->
-        <div style="margin:0 0 20px;padding:0 4px;">
-          <div style="font-size:11px;font-weight:700;color:var(--text-3);letter-spacing:.6px;margin-bottom:10px;">HISTÓRICO DE PAGAMENTOS</div>
-          <div id="asnHistoricoLista" style="display:flex;flex-direction:column;gap:8px;">
-            <div style="font-size:12px;color:var(--text-3);text-align:center;padding:16px;">Carregando...</div>
-          </div>
-        </div>
-
-        <!-- ── PRÓXIMOS PAGAMENTOS DO ANO ─────────────────────── -->
-        <div style="margin:0 0 20px;padding:0 4px;">
-          <div style="font-size:11px;font-weight:700;color:var(--text-3);letter-spacing:.6px;margin-bottom:10px;">PRÓXIMOS PAGAMENTOS</div>
-          <div id="asnProximasLista" style="display:flex;flex-direction:column;gap:4px;">
-            <div style="font-size:12px;color:var(--text-3);text-align:center;padding:8px;">Carregando...</div>
-          </div>
-        </div>
-
-      </div>
-    </div><!-- /asnStatusCard -->
-
-    <!-- ══════════════════════════════════════
-         ESTADO: SEM ASSINATURA (landing)
-    ══════════════════════════════════════ -->
-    <div id="asnSemAssinatura" style="display:none;">
-
-      <!-- TÍTULO DA PÁGINA ────────────────────── -->
-      <div class="asn-page-header asn-animate">
-        <div class="asn-page-header-label">💳 Dojo Systems</div>
-        <div class="asn-page-header-title">Central de<br><span>Assinatura</span></div>
-      </div>
-
-      <!-- CTA PAGAR AGORA (topo — alta visibilidade) ─── -->
-      <div id="asnPagarAgoraBox" class="asn-animate" style="margin:12px 0 4px;">
-        <!-- Trial ativo: aviso de dias restantes + CTA -->
-        <div id="asnTrialAvisoBox" style="display:none;padding:14px 16px;background:rgba(251,191,36,0.08);border:1.5px solid rgba(251,191,36,0.3);border-radius:14px;text-align:center;margin-bottom:12px;">
-          <div style="font-size:13px;font-weight:800;color:#fbbf24;margin-bottom:4px;" id="asnTrialAvisoTexto">⏳ Seu trial termina em breve</div>
-          <div style="font-size:11px;color:rgba(255,255,255,0.5);">Assine agora e garanta acesso ininterrupto</div>
-        </div>
-        <!-- Botão principal Pagar agora -->
-        <button id="asnBtnPagarAgora" onclick="asnPagarAgora()"
-          style="width:100%;padding:16px;background:linear-gradient(135deg,#C9A23A,#f5c542);color:#000;border:none;border-radius:14px;font-size:16px;font-weight:900;cursor:pointer;letter-spacing:.3px;box-shadow:0 4px 20px rgba(201,162,58,0.3);">
-          🚀 Assinar e pagar agora
-        </button>
-        <div style="font-size:10px;color:rgba(255,255,255,0.3);text-align:center;margin-top:6px;">Cartão ou PIX · Ativação imediata</div>
-      </div>
-
-      <!-- NOVIDADES ───────────────────────────── -->
-      <div id="asnNovidadesBox" class="asn-novidades asn-animate asn-animate-d1" style="display:none;margin-top:16px;">
-        <div class="asn-novidades-header">
-          <div class="asn-novidades-titulo">
-            <div class="asn-novidades-dot"></div>
-            Novidades do Sistema
-          </div>
-          <span style="font-size:9px;color:var(--adm-text-3);font-weight:600;">Dojo Systems</span>
-        </div>
-        <div id="asnNovidadesLista"></div>
-      </div>
-
-      <!-- HERO ────────────────────────────── -->
-      <div class="asn-hero asn-animate">
-        <div class="asn-hero-badge">&#127949;&nbsp; CT Manager Pro</div>
-        <h1 class="asn-hero-title">Gerencie seu CT<br>como um profissional</h1>
-        <p class="asn-hero-sub">Controle alunos, presenças, graduações e ranking em um só lugar. Menos planilha, mais tatame.</p>
-        <div class="asn-hero-stat-row">
-          <div class="asn-hero-stat">
-            <div class="asn-hero-stat-n">100%</div>
-            <div class="asn-hero-stat-l">Mobile</div>
-          </div>
-          <div class="asn-hero-stat" style="border-left:1px solid rgba(255,255,255,0.07);border-right:1px solid rgba(255,255,255,0.07);padding:0 24px;">
-            <div class="asn-hero-stat-n">&#8734;</div>
-            <div class="asn-hero-stat-l">Alunos</div>
-          </div>
-          <div class="asn-hero-stat">
-            <div class="asn-hero-stat-n">1 app</div>
-            <div class="asn-hero-stat-l">Tudo junto</div>
-          </div>
-        </div>
-      </div>
-
-      <!-- BENEFITS ────────────────────────── -->
-      <div class="asn-section-label asn-animate asn-animate-d1">
-        <span>O que está incluso</span>
-      </div>
-
-      <div class="asn-benefits asn-animate asn-animate-d1">
-        <div class="asn-benefit">
-          <span class="asn-benefit-icon">&#9989;</span>
-          <div>
-            <div class="asn-benefit-text">Controle de Presença</div>
-            <div class="asn-benefit-sub">Check-in com QR Code ou manual</div>
-          </div>
-        </div>
-        <div class="asn-benefit">
-          <span class="asn-benefit-icon">&#127941;</span>
-          <div>
-            <div class="asn-benefit-text">Ranking de Alunos</div>
-            <div class="asn-benefit-sub">Por treinos e progressão</div>
-          </div>
-        </div>
-        <div class="asn-benefit">
-          <span class="asn-benefit-icon">&#127795;</span>
-          <div>
-            <div class="asn-benefit-text">Gestão de Graduações</div>
-            <div class="asn-benefit-sub">Histórico completo por faixa</div>
-          </div>
-        </div>
-        <div class="asn-benefit">
-          <span class="asn-benefit-icon">&#128203;</span>
-          <div>
-            <div class="asn-benefit-text">Perfil do Aluno</div>
-            <div class="asn-benefit-sub">Dados, saúde e evolução</div>
-          </div>
-        </div>
-        <div class="asn-benefit">
-          <span class="asn-benefit-icon">&#128200;</span>
-          <div>
-            <div class="asn-benefit-text">Dashboard Admin</div>
-            <div class="asn-benefit-sub">Visão geral do seu CT</div>
-          </div>
-        </div>
-        <div class="asn-benefit">
-          <span class="asn-benefit-icon">&#128241;</span>
-          <div>
-            <div class="asn-benefit-text">100% Mobile</div>
-            <div class="asn-benefit-sub">Funciona no celular do aluno</div>
-          </div>
-        </div>
-        <div class="asn-benefit">
-          <span class="asn-benefit-icon">&#128197;</span>
-          <div>
-            <div class="asn-benefit-text">Cronograma de Aulas</div>
-            <div class="asn-benefit-sub">Grade semanal por modalidade</div>
-          </div>
-        </div>
-        <div class="asn-benefit">
-          <span class="asn-benefit-icon">&#128178;</span>
-          <div>
-            <div class="asn-benefit-text">Cobranças Integradas</div>
-            <div class="asn-benefit-sub">Pix e cartão automático</div>
-          </div>
-        </div>
-      </div>
-
-      <!-- PROOF ───────────────────────────── -->
-      <div class="asn-proof asn-animate asn-animate-d2">
-        <div class="asn-proof-row">
-          <span class="asn-proof-icon">&#127941;</span>
-          <span class="asn-proof-text">Feito <em>exclusivamente</em> para academias de artes marciais</span>
-        </div>
-        <div class="asn-proof-row">
-          <span class="asn-proof-icon">&#9889;</span>
-          <span class="asn-proof-text"><em>Menos planilha</em>, mais tempo no tatame</span>
-        </div>
-        <div class="asn-proof-row">
-          <span class="asn-proof-icon">&#128274;</span>
-          <span class="asn-proof-text">Pagamento <em>100% seguro</em> via Mercado Pago</span>
-        </div>
-        <div class="asn-proof-row">
-          <span class="asn-proof-icon">&#128260;</span>
-          <span class="asn-proof-text">Cancele ou troque de plano <em>quando quiser</em></span>
-        </div>
-      </div>
-
-      <!-- PLANS ───────────────────────────── -->
-      <div class="asn-section-label asn-animate asn-animate-d2">
-        <span>Escolha seu plano</span>
-      </div>
-
-      <div id="asnListaPlanos" class="asn-plans asn-animate asn-animate-d3"></div>
-
-      <!-- CTA BOX (step 2 — aparece após selecionar) -->
-      <div id="asnBotaoAssinarBox" class="asn-cta-box">
-        <div class="asn-cta-inner">
-          <div class="asn-cta-plan-row">
-            <div>
-              <div style="font-size:10px;color:var(--text-3);text-transform:uppercase;letter-spacing:0.8px;margin-bottom:3px;">Selecionado</div>
-              <div id="asnBotaoAssinarNome" class="asn-cta-plan-name"></div>
-              <div id="asnBotaoAssinarValor" style="font-size:12px;color:var(--text-2);margin-top:2px;"></div>
-            </div>
-            <div style="display:flex;align-items:center;gap:8px;">
-              <div id="asnCTAPlanVal" class="asn-cta-plan-val"></div>
-              <button onclick="asnFecharFormCartao()" class="asn-cta-dismiss">&#10005;</button>
-            </div>
-          </div>
-          <button onclick="asnAbrirFormCartao()" class="asn-btn-cta">
-            &#128274;&nbsp; Ativar Agora
-          </button>
-          <div style="text-align:center;margin-top:10px;font-size:10px;color:var(--text-3);">
-            &#128274; Pagamento seguro &nbsp;&#183;&nbsp; Cancele quando quiser
-          </div>
-        </div>
-      </div>
-
-      <!-- CARD FORM (step 3) ───────────────── -->
-      <div id="asnFormCartao" class="asn-card-form">
-
-        <!-- Steps -->
-        <div class="asn-steps">
-          <div class="asn-step done">
-            <div class="asn-step-num">&#10003;</div>
-            <span>Plano</span>
-          </div>
-          <div class="asn-step-sep"></div>
-          <div class="asn-step done">
-            <div class="asn-step-num">&#10003;</div>
-            <span>Confirmar</span>
-          </div>
-          <div class="asn-step-sep"></div>
-          <div class="asn-step active">
-            <div class="asn-step-num">3</div>
-            <span>Pagamento</span>
-          </div>
-        </div>
-
-        <!-- Plano resumo -->
-        <div id="asnPlanoResumido" class="asn-plan-resumo">
-          <span id="asnPlanoResumidoNome" class="asn-plan-resumo-name"></span>
-          <span id="asnPlanoResumidoValor" class="asn-plan-resumo-val"></span>
-        </div>
-
-        <!-- Seleção de método de pagamento -->
-        <div style="margin-bottom:20px;">
-          <div style="font-size:11px;font-weight:700;color:var(--text-3);letter-spacing:.5px;margin-bottom:10px;">FORMA DE PAGAMENTO</div>
-          <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;">
-            <button id="asnMetodoCartaoBtn" onclick="asnSelecionarMetodo('cartao')"
-              style="padding:14px 10px;border-radius:14px;border:2px solid var(--gold);background:rgba(201,162,58,0.1);color:var(--gold);font-size:13px;font-weight:800;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:6px;transition:all .2s;">
-              <span style="font-size:24px;">💳</span>
-              <span>Cartão</span>
-              <span style="font-size:9px;font-weight:500;opacity:.8;">Recorrente automático</span>
-            </button>
-            <button id="asnMetodoPixBtn" onclick="asnSelecionarMetodo('pix')"
-              style="padding:14px 10px;border-radius:14px;border:2px solid var(--border);background:transparent;color:var(--text-3);font-size:13px;font-weight:800;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:6px;transition:all .2s;">
-              <span style="font-size:24px;">🟢</span>
-              <span>PIX</span>
-              <span style="font-size:9px;font-weight:500;opacity:.8;">Pagamento único</span>
-            </button>
-          </div>
-        </div>
-
-        <!-- Painel Cartão -->
-        <div id="asnPainelCartao">
-          <div class="asn-card-form-header" style="margin-bottom:14px;">
-            <div class="asn-card-icon">&#128179;</div>
-            <div>
-              <div class="asn-card-form-title">Dados do Cartão</div>
-              <div class="asn-card-form-sub">Seguro · Criptografado pelo Mercado Pago</div>
-            </div>
-          </div>
-          <div class="asn-field">
-            <label class="asn-field-label">Número do Cartão</label>
-            <input type="tel" id="asnCartaoNumero" placeholder="0000 0000 0000 0000" maxlength="19" inputmode="numeric" oninput="asnFormatarCartao(this)">
-          </div>
-          <div class="asn-field">
-            <label class="asn-field-label">Nome no Cartão</label>
-            <input type="text" id="asnCartaoNome" placeholder="Como impresso no cartão" style="text-transform:uppercase;">
-          </div>
-          <div class="asn-field-row">
-            <div>
-              <label class="asn-field-label">Validade</label>
-              <input type="tel" id="asnCartaoValidade" placeholder="MM/AA" maxlength="5" inputmode="numeric" oninput="asnFormatarValidade(this)">
-            </div>
-            <div>
-              <label class="asn-field-label">CVV</label>
-              <input type="tel" id="asnCartaoCVV" placeholder="123" maxlength="4" inputmode="numeric">
-            </div>
-          </div>
-          <div class="asn-field">
-            <label class="asn-field-label">CPF do Titular</label>
-            <input type="tel" id="asnCartaoCPF" placeholder="000.000.000-00" maxlength="14" inputmode="numeric" oninput="asnFormatarCPF(this)">
-          </div>
-          <div id="asnFormMsg" class="asn-form-msg"></div>
-          <button id="asnBtnAssinar" onclick="asnAssinar()" class="asn-btn-cta" style="margin-top:16px;">
-            &#128274;&nbsp; Ativar Assinatura com Cartão
-          </button>
-        </div>
-
-        <!-- Painel PIX -->
-        <div id="asnPainelPix" style="display:none;">
-          <div class="asn-card-form-header" style="margin-bottom:14px;">
-            <div class="asn-card-icon" style="background:rgba(34,197,94,0.15);">🟢</div>
-            <div>
-              <div class="asn-card-form-title">Pagar com PIX</div>
-              <div class="asn-card-form-sub">Gera QR Code · Confirmação automática</div>
-            </div>
-          </div>
-
-          <!-- Estado: antes de gerar -->
-          <div id="asnPixPreGerado">
-            <div style="background:rgba(34,197,94,0.06);border:1px solid rgba(34,197,94,0.15);border-radius:12px;padding:14px;margin-bottom:16px;">
-              <div style="font-size:11px;color:var(--text-2);line-height:1.6;">
-                ✅ Um QR Code será gerado no valor do plano selecionado.<br>
-                ✅ Após o pagamento, o acesso é ativado automaticamente.<br>
-                ⚠️ PIX é pagamento único — renovação manual a cada período.
-              </div>
-            </div>
-            <div id="asnFormMsgPix" class="asn-form-msg"></div>
-            <button id="asnBtnPix" onclick="asnPagarPix()" class="asn-btn-cta" style="background:linear-gradient(135deg,#16a34a,#15803d);">
-              🟢&nbsp; Gerar QR Code PIX
-            </button>
-          </div>
-
-          <!-- Estado: QR Code exibido -->
-          <div id="asnPixArea" style="display:none;text-align:center;">
-            <div style="font-size:12px;font-weight:700;color:var(--text-1);margin-bottom:12px;">📲 Escaneie ou copie o código PIX</div>
-            <img id="asnPixQr" src="" alt="QR Code PIX" style="width:190px;height:190px;border-radius:12px;margin-bottom:12px;display:none;border:3px solid rgba(34,197,94,0.3);">
-            <div style="background:rgba(0,0,0,0.2);border-radius:10px;padding:12px;word-break:break-all;font-size:10px;font-family:monospace;color:var(--text-2);text-align:left;max-height:72px;overflow-y:auto;margin-bottom:10px;" id="asnPixCode"></div>
-            <button onclick="asnCopiarPix()" style="width:100%;padding:11px;background:rgba(34,197,94,0.15);border:1.5px solid rgba(34,197,94,0.3);color:#22c55e;border-radius:10px;font-size:13px;font-weight:700;cursor:pointer;margin-bottom:10px;">
-              📋 Copiar código PIX
-            </button>
-            <div style="font-size:10px;color:var(--text-3);line-height:1.5;" id="asnPixInstrucoes">
-              Abra seu banco → PIX → Copiar e Colar o código acima.<br>O acesso é liberado automaticamente após a confirmação.
-            </div>
-            <div id="asnPixStatus" style="font-size:12px;font-weight:700;margin-top:10px;min-height:18px;color:#22c55e;"></div>
-          </div>
-        </div>
-
-        <button onclick="asnFecharFormCartao()" class="asn-btn-back" style="margin-top:16px;">
-          &#8592; Voltar
-        </button>
-
-      </div><!-- /asnFormCartao -->
-
-    </div><!-- /asnSemAssinatura -->
-
-  </div><!-- /asn-wrap -->
-
-</div><!-- /asnConteudo -->
-
-
-                    </div><!-- /sis-panel-assinante -->
-
-                </div><!-- /admin-container -->
-            </div><!-- /adm-sistema -->
-
-        <!-- end adminScreen -->
-
-        </div>
-        <!-- end main -->
-
-        <!-- STUDENT BOTTOM NAV -->
-   
-
-<!-- Logout -->
+                    <!-- Logout -->
                     <button class="perfil-logout-btn" onclick="handleLogout()" style="margin-top:16px;margin-bottom:80px;">🚪 Sair da Conta</button>
                 </div>
             </div>
@@ -10071,7 +9587,7 @@ textarea:focus {
         <div style="font-size:20px;font-weight:800;color:#D4A529;margin-bottom:8px;">Sistema Indisponível</div>
         <div id="trialBlockedMsg" style="font-size:13px;color:rgba(255,255,255,0.6);line-height:1.6;max-width:300px;margin-bottom:24px;">Entre em contato com o administrador para continuar.</div>
         <div id="trialBlockedSub" style="font-size:11px;color:rgba(255,255,255,0.3);margin-bottom:32px;"></div>
-        <a id="trialWALink" href="https://wa.me/5511999999999?text=Ol%C3%A1%2C%20gostaria%20de%20contratar%20o%20Dojo Systems" target="_blank"
+        <a id="trialWALink" href="https://wa.me/5511999999999?text=Ol%C3%A1%2C%20gostaria%20de%20contratar%20o%20IDESystems" target="_blank"
            style="padding:14px 28px;background:#D4A529;color:#000;border-radius:10px;font-weight:800;font-size:13px;text-decoration:none;display:inline-block;">
             💬 Falar com Suporte
         </a>
@@ -10834,14 +10350,7 @@ textarea:focus {
     </div>
 
     <script>
-        const SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbyPoo09UxvkzpEF8okExscWZz0tbotARFf62vKspAopsMZdJMRcI-JfZTi1d6LnE_cNQQ/exec';
-
-        // ── Multi-Dojo: identifica a academia pela URL ──────────────
-        // Uso: https://seu-app.com?dojo=academia_sp
-        //      https://seu-app.com?dojo=academia_rj
-        const DOJO_ID = (new URLSearchParams(location.search).get('dojo') ||
-                         localStorage.getItem('dojoId') || '').toLowerCase().trim();
-        if (DOJO_ID) localStorage.setItem('dojoId', DOJO_ID);
+        const SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbwLkQJieean2BomVhtftWT7fvzexWKDoJOkfLe3esNVtOPa0X-37mFTdB80oyjde1WRBw/exec';
 
         // ===== PWA INSTALL PROMPT =====
         (function() {
@@ -10850,7 +10359,7 @@ textarea:focus {
                 var manifest = {
                     name: 'Dojo System',
                     short_name: 'Dojo System',
-                    description: 'Sistema de gestão de CT - Dojo Systems',
+                    description: 'Sistema de gestão de CT - IDESystems Tecnologia',
                     start_url: window.location.href,
                     display: 'standalone',
                     background_color: '#0F172A',
@@ -10997,7 +10506,7 @@ textarea:focus {
                 corRGB: '220,38,38',
                 gradient: 'linear-gradient(135deg, #DC2626 0%, #FCA5A5 55%, #7F1D1D 100%)',
                 gradientBg: 'radial-gradient(ellipse at 20% 10%, rgba(220,38,38,0.18) 0%, transparent 60%), radial-gradient(ellipse at 80% 90%, rgba(127,29,29,0.12) 0%, transparent 55%)',
-                btnLabel: '\u2713 Treinei', btnClass: 'mod-btn-karate',
+                btnLabel: '\u2713 Confirmar Treino de Karat\u00ea', btnClass: 'mod-btn-karate',
                 cardBg: 'linear-gradient(145deg, rgba(220,38,38,0.12) 0%, rgba(127,29,29,0.06) 100%)',
                 tag: 'KARAT\u00ca', tagColor: '#DC2626'
             },
@@ -11009,9 +10518,45 @@ textarea:focus {
                 corRGB: '185,28,28',
                 gradient: 'linear-gradient(135deg, #B91C1C 0%, #FCA5A5 55%, #7F1D1D 100%)',
                 gradientBg: 'radial-gradient(ellipse at 20% 10%, rgba(185,28,28,0.18) 0%, transparent 60%), radial-gradient(ellipse at 80% 90%, rgba(127,29,29,0.12) 0%, transparent 55%)',
-                btnLabel: '\u2713 Treinei', btnClass: 'mod-btn-karate',
+                btnLabel: '\u2713 Confirmar Treino de Kyokushin', btnClass: 'mod-btn-karate',
                 cardBg: 'linear-gradient(145deg, rgba(185,28,28,0.12) 0%, rgba(127,29,29,0.06) 100%)',
                 tag: 'KYOKUSHIN', tagColor: '#B91C1C'
+            },
+            {
+                id: 'karate_shotokan', familia: 'karate',
+                icon: '🥋', nome: 'Karatê Shotokan', desc: 'Estilo tradicional fundado por Gichin Funakoshi',
+                navIcon: '🥋', navLabel: 'Shotokan',
+                cor: '#1D4ED8', corDark: '#1E3A8A', corLight: '#93C5FD',
+                corRGB: '29,78,216',
+                gradient: 'linear-gradient(135deg, #1D4ED8 0%, #93C5FD 55%, #1E3A8A 100%)',
+                gradientBg: 'radial-gradient(ellipse at 20% 10%, rgba(29,78,216,0.18) 0%, transparent 60%), radial-gradient(ellipse at 80% 90%, rgba(30,58,138,0.12) 0%, transparent 55%)',
+                btnLabel: '\u2713 Confirmar Treino de Shotokan', btnClass: 'mod-btn-karate',
+                cardBg: 'linear-gradient(145deg, rgba(29,78,216,0.12) 0%, rgba(30,58,138,0.06) 100%)',
+                tag: 'SHOTOKAN', tagColor: '#1D4ED8'
+            },
+            {
+                id: 'karate_shito_ryu', familia: 'karate',
+                icon: '🥋', nome: 'Karatê Shito-Ryu', desc: 'Estilo com foco em kata e técnica refinada',
+                navIcon: '🥋', navLabel: 'Shito-Ryu',
+                cor: '#047857', corDark: '#064E3B', corLight: '#6EE7B7',
+                corRGB: '4,120,87',
+                gradient: 'linear-gradient(135deg, #047857 0%, #6EE7B7 55%, #064E3B 100%)',
+                gradientBg: 'radial-gradient(ellipse at 20% 10%, rgba(4,120,87,0.18) 0%, transparent 60%), radial-gradient(ellipse at 80% 90%, rgba(6,78,59,0.12) 0%, transparent 55%)',
+                btnLabel: '\u2713 Confirmar Treino de Shito-Ryu', btnClass: 'mod-btn-karate',
+                cardBg: 'linear-gradient(145deg, rgba(4,120,87,0.12) 0%, rgba(6,78,59,0.06) 100%)',
+                tag: 'SHITO-RYU', tagColor: '#047857'
+            },
+            {
+                id: 'karate_shorin_ryu', familia: 'karate',
+                icon: '🥋', nome: 'Karatê Shorin-Ryu', desc: 'Estilo de Okinawa — velocidade e agilidade',
+                navIcon: '🥋', navLabel: 'Shorin-Ryu',
+                cor: '#7C3AED', corDark: '#4C1D95', corLight: '#C4B5FD',
+                corRGB: '124,58,237',
+                gradient: 'linear-gradient(135deg, #7C3AED 0%, #C4B5FD 55%, #4C1D95 100%)',
+                gradientBg: 'radial-gradient(ellipse at 20% 10%, rgba(124,58,237,0.18) 0%, transparent 60%), radial-gradient(ellipse at 80% 90%, rgba(76,29,149,0.12) 0%, transparent 55%)',
+                btnLabel: '\u2713 Confirmar Treino de Shorin-Ryu', btnClass: 'mod-btn-karate',
+                cardBg: 'linear-gradient(145deg, rgba(124,58,237,0.12) 0%, rgba(76,29,149,0.06) 100%)',
+                tag: 'SHORIN-RYU', tagColor: '#7C3AED'
             }
         ];
 
@@ -11026,139 +10571,265 @@ textarea:focus {
         //     NUNCA reutilizar lógica de graduação entre modalidades.
         //     NUNCA assumir padrão quando a configuração não existir.
         // =================================================================
-        var MODALIDADES_SCHEMA = (function() {
-    // Faixas base reutilizáveis por estilo
-    var _FAIXAS = {
-        shotokan: [
-            { id:'Branca',   label:'Branca (7º Kyu)',    emoji:'⚪', cor:'#e8e8e8', cssClass:'branca',   kyu:7,  next:'Amarela',   ordemProgresso:1 },
-            { id:'Amarela',  label:'Amarela (6º Kyu)',   emoji:'🟡', cor:'#fdd835', cssClass:'amarela',  kyu:6,  next:'Vermelha',  ordemProgresso:2 },
-            { id:'Vermelha', label:'Vermelha (5º Kyu)',  emoji:'🔴', cor:'#e53935', cssClass:'vermelha', kyu:5,  next:'Laranja',   ordemProgresso:3 },
-            { id:'Laranja',  label:'Laranja (4º Kyu)',   emoji:'🟠', cor:'#f57c00', cssClass:'laranja',  kyu:4,  next:'Verde',     ordemProgresso:4 },
-            { id:'Verde',    label:'Verde (3º Kyu)',     emoji:'🟢', cor:'#2e7d32', cssClass:'verde',    kyu:3,  next:'Roxa',      ordemProgresso:5 },
-            { id:'Roxa',     label:'Roxa (2º Kyu)',     emoji:'🟣', cor:'#6a1b9a', cssClass:'roxa',     kyu:2,  next:'Marrom',    ordemProgresso:6 },
-            { id:'Marrom',   label:'Marrom (1º Kyu)',   emoji:'🟤', cor:'#5d4037', cssClass:'marrom',   kyu:1,  next:'Preta',     ordemProgresso:7 },
-            { id:'Preta',    label:'Preta (1º-10º Dan)', emoji:'⚫', cor:'#1a1a1a', cssClass:'preta',    dan:'1-10', next:null, ordemProgresso:8 },
-        ],
-        shorin: [
-            { id:'Branca',      label:'Branca (7º Kyu)',       emoji:'⚪', cor:'#e8e8e8', cssClass:'branca',  kyu:7, next:'Amarela',     ordemProgresso:1 },
-            { id:'Amarela',     label:'Amarela (6º Kyu)',      emoji:'🟡', cor:'#fdd835', cssClass:'amarela', kyu:6, next:'Laranja',     ordemProgresso:2 },
-            { id:'Laranja',     label:'Laranja (5º Kyu)',      emoji:'🟠', cor:'#f57c00', cssClass:'laranja', kyu:5, next:'Verde',       ordemProgresso:3 },
-            { id:'Verde',       label:'Verde (4º Kyu)',        emoji:'🟢', cor:'#2e7d32', cssClass:'verde',   kyu:4, next:'Roxa',        ordemProgresso:4 },
-            { id:'Roxa',        label:'Roxa (3º Kyu)',        emoji:'🟣', cor:'#6a1b9a', cssClass:'roxa',    kyu:3, next:'Marrom2',     ordemProgresso:5 },
-            { id:'Marrom2',     label:'Marrom (2º Kyu)',      emoji:'🟤', cor:'#5d4037', cssClass:'marrom',  kyu:2, next:'Marrom1',     ordemProgresso:6 },
-            { id:'Marrom1',     label:'Marrom (1º Kyu)',      emoji:'🟤', cor:'#5d4037', cssClass:'marrom',  kyu:1, next:'Preta',       ordemProgresso:7 },
-            { id:'Preta',       label:'Preta (1º-5º Dan)', emoji:'⚫', cor:'#1a1a1a', cssClass:'preta',   dan:'1-5', next:'Coral',     ordemProgresso:8 },
-            { id:'Coral',       label:'Coral (6º-8º Dan)', emoji:'🔴', cor:'#FF6B6B', cssClass:'coral',  dan:'6-8', next:'Vermelha', ordemProgresso:9 },
-            { id:'Vermelha',    label:'Vermelha (9º-10º Dan)',emoji:'🔴', cor:'#b71c1c', cssClass:'vermelha', dan:'9-10', next:null, ordemProgresso:10 },
-        ],
-        goju: [
-            { id:'Branca',   label:'Branca (7º Kyu)',       emoji:'⚪', cor:'#e8e8e8', cssClass:'branca',  kyu:7, next:'Amarela',  ordemProgresso:1 },
-            { id:'Amarela',  label:'Amarela (6º Kyu)',      emoji:'🟡', cor:'#fdd835', cssClass:'amarela', kyu:6, next:'Laranja',  ordemProgresso:2 },
-            { id:'Laranja',  label:'Laranja (5º Kyu)',      emoji:'🟠', cor:'#f57c00', cssClass:'laranja', kyu:5, next:'Verde',    ordemProgresso:3 },
-            { id:'Verde',    label:'Verde (4º Kyu)',        emoji:'🟢', cor:'#2e7d32', cssClass:'verde',   kyu:4, next:'Azul',     ordemProgresso:4 },
-            { id:'Azul',     label:'Azul (3º Kyu)',        emoji:'🔵', cor:'#1565c0', cssClass:'azul',    kyu:3, next:'Marrom2',  ordemProgresso:5 },
-            { id:'Marrom2',  label:'Marrom (2º Kyu)',      emoji:'🟤', cor:'#5d4037', cssClass:'marrom',  kyu:2, next:'Marrom1',  ordemProgresso:6 },
-            { id:'Marrom1',  label:'Marrom (1º Kyu)',      emoji:'🟤', cor:'#5d4037', cssClass:'marrom',  kyu:1, next:'Preta',    ordemProgresso:7 },
-            { id:'Preta',    label:'Preta (1º-5º Dan)', emoji:'⚫', cor:'#1a1a1a', cssClass:'preta',   dan:'1-5', next:'Coral', ordemProgresso:8 },
-            { id:'Coral',    label:'Coral (6º-8º Dan)', emoji:'🔴', cor:'#FF6B6B', cssClass:'coral',  dan:'6-8', next:'Vermelha', ordemProgresso:9 },
-            { id:'Vermelha', label:'Vermelha (9º-10º Dan)',emoji:'🔴', cor:'#b71c1c', cssClass:'vermelha', dan:'9-10', next:null, ordemProgresso:10 },
-        ],
-        kyokushin: [
-            { id:'Laranja',           label:'Laranja (10º Kyu)',           emoji:'🟠', cor:'#f57c00', cssClass:'laranja', kyu:10, next:'Laranja_Ponta',       ordemProgresso:1 },
-            { id:'Laranja_Ponta',     label:'Laranja c/ Ponta (9º Kyu)',  emoji:'🟠', cor:'#f57c00', cssClass:'laranja', kyu:9,  next:'Azul',               ordemProgresso:2 },
-            { id:'Azul',              label:'Azul (8º Kyu)',               emoji:'🔵', cor:'#1565c0', cssClass:'azul',    kyu:8,  next:'Azul_Ponta',         ordemProgresso:3 },
-            { id:'Azul_Ponta',        label:'Azul c/ Ponta (7º Kyu)',     emoji:'🔵', cor:'#1565c0', cssClass:'azul',    kyu:7,  next:'Amarela',            ordemProgresso:4 },
-            { id:'Amarela',           label:'Amarela (6º Kyu)',            emoji:'🟡', cor:'#fdd835', cssClass:'amarela', kyu:6,  next:'Amarela_Ponta',      ordemProgresso:5 },
-            { id:'Amarela_Ponta',     label:'Amarela c/ Ponta (5º Kyu)',  emoji:'🟡', cor:'#fdd835', cssClass:'amarela', kyu:5,  next:'Verde',              ordemProgresso:6 },
-            { id:'Verde',             label:'Verde (4º Kyu)',              emoji:'🟢', cor:'#2e7d32', cssClass:'verde',   kyu:4,  next:'Verde_Ponta',        ordemProgresso:7 },
-            { id:'Verde_Ponta',       label:'Verde c/ Ponta (3º Kyu)',    emoji:'🟢', cor:'#2e7d32', cssClass:'verde',   kyu:3,  next:'Marrom',             ordemProgresso:8 },
-            { id:'Marrom',            label:'Marrom (2º Kyu)',             emoji:'🟤', cor:'#5d4037', cssClass:'marrom',  kyu:2,  next:'Marrom_Ponta',       ordemProgresso:9 },
-            { id:'Marrom_Ponta',      label:'Marrom c/ Ponta (1º Kyu)',   emoji:'🟤', cor:'#5d4037', cssClass:'marrom',  kyu:1,  next:'Preta',              ordemProgresso:10 },
-            { id:'Preta',             label:'Preta (1º-10º Dan)',       emoji:'⚫', cor:'#1a1a1a', cssClass:'preta',   dan:'1-10', next:null,            ordemProgresso:11 },
-        ],
-        wado: [
-            { id:'Branca',   label:'Branca (9º Kyu)',       emoji:'⚪', cor:'#e8e8e8', cssClass:'branca',  kyu:9, next:'Amarela',  ordemProgresso:1 },
-            { id:'Amarela',  label:'Amarela (8º Kyu)',      emoji:'🟡', cor:'#fdd835', cssClass:'amarela', kyu:8, next:'Laranja',  ordemProgresso:2 },
-            { id:'Laranja',  label:'Laranja (7º Kyu)',      emoji:'🟠', cor:'#f57c00', cssClass:'laranja', kyu:7, next:'Verde',    ordemProgresso:3 },
-            { id:'Verde',    label:'Verde (6º Kyu)',        emoji:'🟢', cor:'#2e7d32', cssClass:'verde',   kyu:6, next:'Azul',     ordemProgresso:4 },
-            { id:'Azul',     label:'Azul (5º Kyu)',        emoji:'🔵', cor:'#1565c0', cssClass:'azul',    kyu:5, next:'Roxa',     ordemProgresso:5 },
-            { id:'Roxa',     label:'Roxa (4º Kyu)',        emoji:'🟣', cor:'#6a1b9a', cssClass:'roxa',    kyu:4, next:'Marrom3',  ordemProgresso:6 },
-            { id:'Marrom3',  label:'Marrom (3º Kyu)',      emoji:'🟤', cor:'#5d4037', cssClass:'marrom',  kyu:3, next:'Marrom2',  ordemProgresso:7 },
-            { id:'Marrom2',  label:'Marrom (2º Kyu)',      emoji:'🟤', cor:'#5d4037', cssClass:'marrom',  kyu:2, next:'Marrom1',  ordemProgresso:8 },
-            { id:'Marrom1',  label:'Marrom (1º Kyu)',      emoji:'🟤', cor:'#5d4037', cssClass:'marrom',  kyu:1, next:'Preta',    ordemProgresso:9 },
-            { id:'Preta',    label:'Preta (1º-10º Dan)', emoji:'⚫', cor:'#1a1a1a', cssClass:'preta',  dan:'1-10', next:null, ordemProgresso:10 },
-        ],
-        shito: [
-            { id:'Branca',   label:'Branca (7º Kyu)',   emoji:'⚪', cor:'#e8e8e8', cssClass:'branca',  kyu:7, next:'Amarela',  ordemProgresso:1 },
-            { id:'Amarela',  label:'Amarela (6º Kyu)',  emoji:'🟡', cor:'#fdd835', cssClass:'amarela', kyu:6, next:'Laranja',  ordemProgresso:2 },
-            { id:'Laranja',  label:'Laranja (5º Kyu)',  emoji:'🟠', cor:'#f57c00', cssClass:'laranja', kyu:5, next:'Verde',    ordemProgresso:3 },
-            { id:'Verde',    label:'Verde (4º Kyu)',    emoji:'🟢', cor:'#2e7d32', cssClass:'verde',   kyu:4, next:'Azul',     ordemProgresso:4 },
-            { id:'Azul',     label:'Azul (3º Kyu)',    emoji:'🔵', cor:'#1565c0', cssClass:'azul',    kyu:3, next:'Roxa',     ordemProgresso:5 },
-            { id:'Roxa',     label:'Roxa (2º Kyu)',    emoji:'🟣', cor:'#6a1b9a', cssClass:'roxa',    kyu:2, next:'Marrom3',  ordemProgresso:6 },
-            { id:'Marrom3',  label:'Marrom (3º Kyu)',  emoji:'🟤', cor:'#5d4037', cssClass:'marrom',  kyu:3, next:'Marrom2',  ordemProgresso:7 },
-            { id:'Marrom2',  label:'Marrom (2º Kyu)',  emoji:'🟤', cor:'#5d4037', cssClass:'marrom',  kyu:2, next:'Marrom1',  ordemProgresso:8 },
-            { id:'Marrom1',  label:'Marrom (1º Kyu)',  emoji:'🟤', cor:'#5d4037', cssClass:'marrom',  kyu:1, next:'Preta',    ordemProgresso:9 },
-            { id:'Preta',    label:'Preta (1º-10º Dan)', emoji:'⚫', cor:'#1a1a1a', cssClass:'preta', dan:'1-10', next:null, ordemProgresso:10 },
-        ],
-        uechi: [
-            { id:'Branca',   label:'Branca (8º Kyu)',   emoji:'⚪', cor:'#e8e8e8', cssClass:'branca',  kyu:8, next:'Amarela',  ordemProgresso:1 },
-            { id:'Amarela',  label:'Amarela (7º Kyu)',  emoji:'🟡', cor:'#fdd835', cssClass:'amarela', kyu:7, next:'Verde',    ordemProgresso:2 },
-            { id:'Verde',    label:'Verde (6º Kyu)',    emoji:'🟢', cor:'#2e7d32', cssClass:'verde',   kyu:6, next:'Laranja',  ordemProgresso:3 },
-            { id:'Laranja',  label:'Laranja (5º Kyu)',  emoji:'🟠', cor:'#f57c00', cssClass:'laranja', kyu:5, next:'Azul',     ordemProgresso:4 },
-            { id:'Azul',     label:'Azul (4º Kyu)',    emoji:'🔵', cor:'#1565c0', cssClass:'azul',    kyu:4, next:'Roxa',     ordemProgresso:5 },
-            { id:'Roxa',     label:'Roxa (3º Kyu)',    emoji:'🟣', cor:'#6a1b9a', cssClass:'roxa',    kyu:3, next:'Marrom2',  ordemProgresso:6 },
-            { id:'Marrom2',  label:'Marrom (2º Kyu)',  emoji:'🟤', cor:'#5d4037', cssClass:'marrom',  kyu:2, next:'Marrom1',  ordemProgresso:7 },
-            { id:'Marrom1',  label:'Marrom (1º Kyu)',  emoji:'🟤', cor:'#5d4037', cssClass:'marrom',  kyu:1, next:'Preta',    ordemProgresso:8 },
-            { id:'Preta',    label:'Preta (1º-10º Dan)', emoji:'⚫', cor:'#1a1a1a', cssClass:'preta', dan:'1-10', next:null, ordemProgresso:9 },
-        ],
-        infantil: [
-            { id:'Branca',   label:'Branca',  emoji:'⚪', cor:'#e8e8e8', cssClass:'branca',  ordemProgresso:1, next:'Amarela' },
-            { id:'Amarela',  label:'Amarela', emoji:'🟡', cor:'#fdd835', cssClass:'amarela', ordemProgresso:2, next:'Laranja' },
-            { id:'Laranja',  label:'Laranja', emoji:'🟠', cor:'#f57c00', cssClass:'laranja', ordemProgresso:3, next:'Verde' },
-            { id:'Verde',    label:'Verde',   emoji:'🟢', cor:'#2e7d32', cssClass:'verde',   ordemProgresso:4, next:'Roxa' },
-            { id:'Roxa',     label:'Roxa',    emoji:'🟣', cor:'#6a1b9a', cssClass:'roxa',    ordemProgresso:5, next:'Marrom' },
-            { id:'Marrom',   label:'Marrom',  emoji:'🟤', cor:'#5d4037', cssClass:'marrom',  ordemProgresso:6, next:'Preta' },
-            { id:'Preta',    label:'Preta (1º Dan)', emoji:'⚫', cor:'#1a1a1a', cssClass:'preta', dan:'1', next:null, ordemProgresso:7 },
-        ],
-    };
+        var MODALIDADES_SCHEMA = {
 
-    function _makeSchema(id, nome, roadmapTitulo, roadmapSub, faixasKey, confirmarBtn) {
-        return {
-            id: id,
-            graduacao: {
-                tipo: 'faixa_cintura', hasGraduacao: true, hasFaixa: true,
-                hasPrajied: false, labelFaixa: 'Faixa / Kyu', labelGrau: 'Dan',
-                labelGrauPlural: 'Dans', maxGrausPorFaixa: null, simbolo: 'kyu_dan',
-                faixas: _FAIXAS[faixasKey],
+            karate: {
+                id: 'karate',
+                graduacao: {
+                    tipo:          'faixa_cintura',
+                    hasGraduacao:  true,
+                    hasFaixa:      true,
+                    hasPrajied:    false,
+                    labelFaixa:    'Faixa / Kyu',
+                    labelGrau:     'Dan',
+                    labelGrauPlural: 'Dans',
+                    maxGrausPorFaixa: null,
+                    simbolo:       'kyu_dan',
+                    faixas: [
+                        { id:'Branca',   label:'Branca (10º Kyu)',  emoji:'⚪', cor:'#e8e8e8', cssClass:'branca',  next:'Amarela', kyu:10, ordemProgresso:1 },
+                        { id:'Amarela',  label:'Amarela (9º Kyu)',  emoji:'🟡', cor:'#fdd835', cssClass:'amarela', next:'Laranja', kyu:9,  ordemProgresso:2 },
+                        { id:'Laranja',  label:'Laranja (8º Kyu)',  emoji:'🟠', cor:'#f57c00', cssClass:'laranja', next:'Verde',   kyu:8,  ordemProgresso:3 },
+                        { id:'Verde',    label:'Verde (7º Kyu)',    emoji:'🟢', cor:'#2e7d32', cssClass:'verde',   next:'Azul',   kyu:7,  ordemProgresso:4 },
+                        { id:'Azul',     label:'Azul (6º Kyu)',     emoji:'🔵', cor:'#1565c0', cssClass:'azul',   next:'Roxa',   kyu:6,  ordemProgresso:5 },
+                        { id:'Roxa',     label:'Roxa (5º Kyu)',     emoji:'🟣', cor:'#6a1b9a', cssClass:'roxa',   next:'Marrom', kyu:5,  ordemProgresso:6 },
+                        { id:'Marrom',   label:'Marrom (4º Kyu)',   emoji:'🟤', cor:'#5d4037', cssClass:'marrom', next:'Preta',  kyu:4,  ordemProgresso:7 },
+                        { id:'Preta',    label:'Preta (1º-9º Dan)', emoji:'⚫', cor:'#1a1a1a', cssClass:'preta',  next:'Vermelha', dan:'1-9', ordemProgresso:8 },
+                        { id:'Vermelha', label:'Vermelha (10º Dan)',emoji:'🔴', cor:'#c62828', cssClass:'vermelha',next:null, dan:'10', ordemProgresso:9 },
+                    ],
+                },
+                nomenclatura: {
+                    treino:        'Treino / Kumite',
+                    aula:          'Aula',
+                    professor:     'Sensei',
+                    aluno:         'Karateka',
+                    academia:      'Dojo',
+                    faixa:         'Faixa',
+                    faixas:        'Faixas',
+                    grau:          'Kyu / Dan',
+                    graus:         'Kyus / Dans',
+                    confirmarBtn:  '✓ Confirmar Treino de Karatê',
+                    evolucaoTitulo:'Minha Progressão',
+                    roadmapTitulo: '🥋 Sistema de Graduação — Karatê',
+                    roadmapSub:    'Do 10º Kyu ao 10º Dan',
+                },
+                ui: {
+                    mostrarFaixa:     true,
+                    mostrarGraus:     true,
+                    mostrarPrajied:   false,
+                    mostrarRoadmap:   true,
+                    mostrarFrequencia:true,
+                    mostrarCriterios: false,
+                    roadmapTipo:      'cintura',
+                    iconeEvo:         '🥋',
+                },
             },
-            nomenclatura: {
-                treino: 'Treino / Kumite', aula: 'Aula', professor: 'Sensei',
-                aluno: 'Karateka', academia: 'Dojo', faixa: 'Faixa', faixas: 'Faixas',
-                grau: 'Kyu / Dan', graus: 'Kyus / Dans',
-                confirmarBtn: confirmarBtn || ('\u2713 Treinei'),
-                evolucaoTitulo: 'Minha Progressao',
-                roadmapTitulo: roadmapTitulo, roadmapSub: roadmapSub,
+
+            karate_kyokushin: {
+                id: 'karate_kyokushin',
+                graduacao: {
+                    tipo:             'faixa_cintura',
+                    hasGraduacao:     true,
+                    hasFaixa:         true,
+                    hasPrajied:       false,
+                    labelFaixa:       'Faixa / Kyu',
+                    labelGrau:        'Dan',
+                    labelGrauPlural:  'Dans',
+                    maxGrausPorFaixa: null,
+                    simbolo:          'kyu_dan',
+                    faixas: [
+                        { id:'Laranja',             label:'Laranja (10º Kyu)',            emoji:'🟠', cor:'#f57c00', cssClass:'laranja',  next:'Laranja_AzulPonta', kyu:10, ordemProgresso:1  },
+                        { id:'Laranja_AzulPonta',   label:'Laranja Ponta Azul (9º Kyu)',  emoji:'🟠', cor:'#f57c00', cssClass:'laranja',  next:'Azul',              kyu:9,  ordemProgresso:2  },
+                        { id:'Azul',                label:'Azul (8º Kyu)',                emoji:'🔵', cor:'#1565c0', cssClass:'azul',     next:'Azul_AmarelaPonta', kyu:8,  ordemProgresso:3  },
+                        { id:'Azul_AmarelaPonta',   label:'Azul Ponta Amarela (7º Kyu)',  emoji:'🔵', cor:'#1565c0', cssClass:'azul',     next:'Amarela',           kyu:7,  ordemProgresso:4  },
+                        { id:'Amarela',             label:'Amarela (6º Kyu)',              emoji:'🟡', cor:'#fdd835', cssClass:'amarela',  next:'Amarela_VerdePonta',kyu:6,  ordemProgresso:5  },
+                        { id:'Amarela_VerdePonta',  label:'Amarela Ponta Verde (5º Kyu)', emoji:'🟡', cor:'#fdd835', cssClass:'amarela',  next:'Verde',             kyu:5,  ordemProgresso:6  },
+                        { id:'Verde',               label:'Verde (4º Kyu)',               emoji:'🟢', cor:'#2e7d32', cssClass:'verde',    next:'Verde_MarromPonta', kyu:4,  ordemProgresso:7  },
+                        { id:'Verde_MarromPonta',   label:'Verde Ponta Marrom (3º Kyu)',  emoji:'🟢', cor:'#2e7d32', cssClass:'verde',    next:'Marrom',            kyu:3,  ordemProgresso:8  },
+                        { id:'Marrom',              label:'Marrom (2º Kyu)',               emoji:'🟤', cor:'#5d4037', cssClass:'marrom',   next:'Marrom_PretaPonta', kyu:2,  ordemProgresso:9  },
+                        { id:'Marrom_PretaPonta',   label:'Marrom Ponta Preta (1º Kyu)',  emoji:'🟤', cor:'#5d4037', cssClass:'marrom',   next:'Preta',             kyu:1,  ordemProgresso:10 },
+                        { id:'Preta',               label:'Preta (1º-9º Dan)',             emoji:'⚫', cor:'#1a1a1a', cssClass:'preta',    next:null, dan:'1-9',      ordemProgresso:11 },
+                    ],
+                },
+                nomenclatura: {
+                    treino:         'Treino / Kumite',
+                    aula:           'Aula',
+                    professor:      'Sensei',
+                    aluno:          'Karateka',
+                    academia:       'Dojo',
+                    faixa:          'Faixa',
+                    faixas:         'Faixas',
+                    grau:           'Kyu / Dan',
+                    graus:          'Kyus / Dans',
+                    confirmarBtn:   '✓ Confirmar Treino de Kyokushin',
+                    evolucaoTitulo: 'Minha Progressão',
+                    roadmapTitulo:  '🥋 Sistema de Graduação — Kyokushin',
+                    roadmapSub:     'Do 10º Kyu ao 9º Dan',
+                },
+                ui: {
+                    mostrarFaixa:      true,
+                    mostrarGraus:      true,
+                    mostrarPrajied:    false,
+                    mostrarRoadmap:    true,
+                    mostrarFrequencia: true,
+                    mostrarCriterios:  false,
+                    roadmapTipo:       'cintura',
+                    iconeEvo:          '🥋',
+                },
             },
-            ui: {
-                mostrarFaixa: true, mostrarGraus: true, mostrarPrajied: false,
-                mostrarRoadmap: true, mostrarFrequencia: true, mostrarCriterios: false,
-                roadmapTipo: 'cintura', iconeEvo: '\U0001F94B',
+
+            // ── Karatê Shotokan ────────────────────────────────────────────
+            karate_shotokan: {
+                id: 'karate_shotokan',
+                graduacao: {
+                    tipo:             'faixa_cintura',
+                    hasGraduacao:     true,
+                    hasFaixa:         true,
+                    hasPrajied:       false,
+                    labelFaixa:       'Faixa / Kyu',
+                    labelGrau:        'Dan',
+                    labelGrauPlural:  'Dans',
+                    maxGrausPorFaixa: null,
+                    simbolo:          'kyu_dan',
+                    faixas: [
+                        { id:'Branca',   label:'Branca (7º Kyu)',   emoji:'⚪', cor:'#e0e0e0', cssClass:'branca',   next:'Amarela',   kyu:7, ordemProgresso:1 },
+                        { id:'Amarela',  label:'Amarela (6º Kyu)',  emoji:'🟡', cor:'#FFD600', cssClass:'amarela',  next:'Vermelha',  kyu:6, ordemProgresso:2 },
+                        { id:'Vermelha', label:'Vermelha (5º Kyu)', emoji:'🔴', cor:'#C62828', cssClass:'vermelha', next:'Laranja',   kyu:5, ordemProgresso:3 },
+                        { id:'Laranja',  label:'Laranja (5º Kyu)',  emoji:'🟠', cor:'#FF6D00', cssClass:'laranja',  next:'Verde',     kyu:5, ordemProgresso:4 },
+                        { id:'Verde',    label:'Verde (3º Kyu)',    emoji:'🟢', cor:'#2E7D32', cssClass:'verde',    next:'Roxa',      kyu:3, ordemProgresso:5 },
+                        { id:'Roxa',     label:'Roxa (2º Kyu)',     emoji:'🟣', cor:'#6A1B9A', cssClass:'roxa',     next:'Marrom',    kyu:2, ordemProgresso:6 },
+                        { id:'Marrom',   label:'Marrom (1º Kyu)',   emoji:'🟤', cor:'#5D4037', cssClass:'marrom',   next:'Preta',     kyu:1, ordemProgresso:7 },
+                        { id:'Preta',    label:'Preta (1º-5º Dan)', emoji:'⚫', cor:'#1a1a1a', cssClass:'preta',    next:null, dan:'1-5', ordemProgresso:8 },
+                    ],
+                },
+                nomenclatura: {
+                    treino:         'Treino',
+                    aula:           'Aula',
+                    professor:      'Sensei',
+                    aluno:          'Karateka',
+                    academia:       'Dojo',
+                    faixa:          'Faixa',
+                    faixas:         'Faixas',
+                    grau:           'Kyu / Dan',
+                    graus:          'Kyus / Dans',
+                    confirmarBtn:   '✓ Confirmar Treino de Shotokan',
+                    evolucaoTitulo: 'Minha Progressão — Shotokan',
+                    roadmapTitulo:  '🥋 Sistema de Graduação — Shotokan',
+                    roadmapSub:     'Branca → Amarela → Vermelha → Laranja → Verde → Roxa → Marrom → Preta',
+                },
+                ui: {
+                    mostrarFaixa:      true,
+                    mostrarGraus:      true,
+                    mostrarPrajied:    false,
+                    mostrarRoadmap:    true,
+                    mostrarFrequencia: true,
+                    mostrarCriterios:  false,
+                    roadmapTipo:       'cintura',
+                    iconeEvo:          '🥋',
+                },
             },
+
+            // ── Karatê Shito-Ryu ───────────────────────────────────────────
+            karate_shito_ryu: {
+                id: 'karate_shito_ryu',
+                graduacao: {
+                    tipo:             'faixa_cintura',
+                    hasGraduacao:     true,
+                    hasFaixa:         true,
+                    hasPrajied:       false,
+                    labelFaixa:       'Faixa / Kyu',
+                    labelGrau:        'Dan',
+                    labelGrauPlural:  'Dans',
+                    maxGrausPorFaixa: null,
+                    simbolo:          'kyu_dan',
+                    faixas: [
+                        { id:'Branca',  label:'Branca (10º Kyu)', emoji:'⚪', cor:'#e0e0e0', cssClass:'branca',  next:'Amarela',  kyu:10, ordemProgresso:1 },
+                        { id:'Amarela', label:'Amarela (9º Kyu)', emoji:'🟡', cor:'#FFD600', cssClass:'amarela', next:'Laranja',  kyu:9,  ordemProgresso:2 },
+                        { id:'Laranja', label:'Laranja (8º Kyu)', emoji:'🟠', cor:'#FF6D00', cssClass:'laranja', next:'Verde',    kyu:8,  ordemProgresso:3 },
+                        { id:'Verde',   label:'Verde (7º Kyu)',   emoji:'🟢', cor:'#2E7D32', cssClass:'verde',   next:'Azul',     kyu:7,  ordemProgresso:4 },
+                        { id:'Azul',    label:'Azul (6º Kyu)',    emoji:'🔵', cor:'#1565C0', cssClass:'azul',    next:'Roxa',     kyu:6,  ordemProgresso:5 },
+                        { id:'Roxa',    label:'Roxa (5º Kyu)',    emoji:'🟣', cor:'#6A1B9A', cssClass:'roxa',    next:'Marrom',   kyu:5,  ordemProgresso:6 },
+                        { id:'Marrom',  label:'Marrom (4º Kyu)',  emoji:'🟤', cor:'#5D4037', cssClass:'marrom',  next:'Preta',    kyu:4,  ordemProgresso:7 },
+                        { id:'Preta',   label:'Preta (1º-9º Dan)',emoji:'⚫', cor:'#1a1a1a', cssClass:'preta',   next:null, dan:'1-9', ordemProgresso:8 },
+                    ],
+                },
+                nomenclatura: {
+                    treino:         'Treino',
+                    aula:           'Aula',
+                    professor:      'Sensei',
+                    aluno:          'Karateka',
+                    academia:       'Dojo',
+                    faixa:          'Faixa',
+                    faixas:         'Faixas',
+                    grau:           'Kyu / Dan',
+                    graus:          'Kyus / Dans',
+                    confirmarBtn:   '✓ Confirmar Treino de Shito-Ryu',
+                    evolucaoTitulo: 'Minha Progressão — Shito-Ryu',
+                    roadmapTitulo:  '🥋 Sistema de Graduação — Shito-Ryu',
+                    roadmapSub:     'Do 10º Kyu ao 9º Dan',
+                },
+                ui: {
+                    mostrarFaixa:      true,
+                    mostrarGraus:      true,
+                    mostrarPrajied:    false,
+                    mostrarRoadmap:    true,
+                    mostrarFrequencia: true,
+                    mostrarCriterios:  false,
+                    roadmapTipo:       'cintura',
+                    iconeEvo:          '🥋',
+                },
+            },
+
+            // ── Karatê Shorin-Ryu ──────────────────────────────────────────
+            karate_shorin_ryu: {
+                id: 'karate_shorin_ryu',
+                graduacao: {
+                    tipo:             'faixa_cintura',
+                    hasGraduacao:     true,
+                    hasFaixa:         true,
+                    hasPrajied:       false,
+                    labelFaixa:       'Faixa / Kyu',
+                    labelGrau:        'Dan',
+                    labelGrauPlural:  'Dans',
+                    maxGrausPorFaixa: null,
+                    simbolo:          'kyu_dan',
+                    faixas: [
+                        { id:'Branca',  label:'Branca (10º Kyu)', emoji:'⚪', cor:'#e0e0e0', cssClass:'branca',  next:'Amarela',  kyu:10, ordemProgresso:1 },
+                        { id:'Amarela', label:'Amarela (9º Kyu)', emoji:'🟡', cor:'#FFD600', cssClass:'amarela', next:'Laranja',  kyu:9,  ordemProgresso:2 },
+                        { id:'Laranja', label:'Laranja (8º Kyu)', emoji:'🟠', cor:'#FF6D00', cssClass:'laranja', next:'Verde',    kyu:8,  ordemProgresso:3 },
+                        { id:'Verde',   label:'Verde (7º Kyu)',   emoji:'🟢', cor:'#2E7D32', cssClass:'verde',   next:'Azul',     kyu:7,  ordemProgresso:4 },
+                        { id:'Azul',    label:'Azul (6º Kyu)',    emoji:'🔵', cor:'#1565C0', cssClass:'azul',    next:'Roxa',     kyu:6,  ordemProgresso:5 },
+                        { id:'Roxa',    label:'Roxa (5º Kyu)',    emoji:'🟣', cor:'#6A1B9A', cssClass:'roxa',    next:'Marrom',   kyu:5,  ordemProgresso:6 },
+                        { id:'Marrom',  label:'Marrom (4º Kyu)',  emoji:'🟤', cor:'#5D4037', cssClass:'marrom',  next:'Preta',    kyu:4,  ordemProgresso:7 },
+                        { id:'Preta',   label:'Preta (1º-9º Dan)',emoji:'⚫', cor:'#1a1a1a', cssClass:'preta',   next:null, dan:'1-9', ordemProgresso:8 },
+                    ],
+                },
+                nomenclatura: {
+                    treino:         'Treino',
+                    aula:           'Aula',
+                    professor:      'Sensei',
+                    aluno:          'Karateka',
+                    academia:       'Dojo',
+                    faixa:          'Faixa',
+                    faixas:         'Faixas',
+                    grau:           'Kyu / Dan',
+                    graus:          'Kyus / Dans',
+                    confirmarBtn:   '✓ Confirmar Treino de Shorin-Ryu',
+                    evolucaoTitulo: 'Minha Progressão — Shorin-Ryu',
+                    roadmapTitulo:  '🥋 Sistema de Graduação — Shorin-Ryu',
+                    roadmapSub:     'Do 10º Kyu ao 9º Dan · Estilo de Okinawa',
+                },
+                ui: {
+                    mostrarFaixa:      true,
+                    mostrarGraus:      true,
+                    mostrarPrajied:    false,
+                    mostrarRoadmap:    true,
+                    mostrarFrequencia: true,
+                    mostrarCriterios:  false,
+                    roadmapTipo:       'cintura',
+                    iconeEvo:          '🥋',
+                },
+            }
         };
-    }
-
-    return {
-        karate:            _makeSchema('karate',            'Karate',          '\U0001F94B Sistema de Graduacao Karate',    'Do 7º Kyu ao 10º Dan', 'shotokan'),
-        karate_shotokan:   _makeSchema('karate_shotokan',   'Shotokan',        '\U0001F94B Graduacao Shotokan (CBK/JKA)',   'Do 7º Kyu ao 10º Dan', 'shotokan'),
-        karate_shorin_ryu: _makeSchema('karate_shorin_ryu', 'Shorin-Ryu',      '\U0001F94B Graduacao Shorin-Ryu',           'Do 7º Kyu ao 10º Dan + Coral/Vermelha', 'shorin'),
-        karate_goju_ryu:   _makeSchema('karate_goju_ryu',   'Goju-Ryu',        '\U0001F94B Graduacao Goju-Ryu',             'Do 7º Kyu ao 10º Dan + Coral/Vermelha', 'goju'),
-        karate_kyokushin:  _makeSchema('karate_kyokushin',  'Kyokushin',       '\U0001F94B Graduacao Kyokushin',            'Do 10º Kyu (c/ pontas) ao 10º Dan', 'kyokushin', '\u2713 Treinei'),
-        karate_wado_ryu:   _makeSchema('karate_wado_ryu',   'Wado-Ryu',        '\U0001F94B Graduacao Wado-Ryu',             'Do 9º Kyu ao 10º Dan', 'wado'),
-        karate_shito_ryu:  _makeSchema('karate_shito_ryu',  'Shito-Ryu',       '\U0001F94B Graduacao Shito-Ryu',            'Do 7º Kyu ao 10º Dan', 'shito'),
-        karate_uechi_ryu:  _makeSchema('karate_uechi_ryu',  'Uechi-Ryu',       '\U0001F94B Graduacao Uechi-Ryu',            'Do 8º Kyu ao 10º Dan', 'uechi'),
-        karate_infantil:   _makeSchema('karate_infantil',   'Karate Infantil', '\U0001F94B Graduacao Karate Infantil',      'Branca ao 1º Dan', 'infantil', '\u2713 Treinei'),
-    };
-})()
 
         // =================================================================
         // 🛡️  MODALIDADE GUARD — sistema de validação e acesso ao schema
@@ -11179,6 +10850,14 @@ textarea:focus {
                 'karate_kyokushin':     'karate_kyokushin',
                 'kyokushin':            'karate_kyokushin',
                 'kyokushinkai':         'karate_kyokushin',
+                'karate_shotokan':      'karate_shotokan',
+                'shotokan':             'karate_shotokan',
+                'karate_shito_ryu':     'karate_shito_ryu',
+                'shito_ryu':            'karate_shito_ryu',
+                'shito-ryu':            'karate_shito_ryu',
+                'karate_shorin_ryu':    'karate_shorin_ryu',
+                'shorin_ryu':           'karate_shorin_ryu',
+                'shorin-ryu':           'karate_shorin_ryu',
             },
 
             /**
@@ -11194,7 +10873,7 @@ textarea:focus {
              * Ordem de resolução:
              *   1. Alias semântico (PRIORIDADE MÁXIMA) — evita que schemas dinâmicos
              *      com gradTipo:'nenhum' injetados pelo loadCustomModalidades sobrescrevam
-             *      schemas estáticos curados (ex: jiu_jitsu → karate)
+             *      schemas estáticos curados (ex: jiu_jitsu → bjj_adulto)
              *   2. Match direto com modId original
              *   3. Match após normalização (lowercase + hífens → underscore)
              * Retorna null (NUNCA um fallback genérico) se não encontrar.
@@ -11205,7 +10884,7 @@ textarea:focus {
                 // 1. Alias SEMPRE primeiro — previne schema dinâmico ruim de ganhar
                 var aliasTarget = this._ALIASES[normalized] || this._ALIASES[modId];
                 if (aliasTarget && MODALIDADES_SCHEMA[aliasTarget]) return MODALIDADES_SCHEMA[aliasTarget];
-                // 2. Match direto (IDs canônicos como karate, karate_shotokan, karate_shubu_do...)
+                // 2. Match direto (IDs canônicos como bjj_adulto, karate, judo...)
                 if (MODALIDADES_SCHEMA[modId]) return MODALIDADES_SCHEMA[modId];
                 // 3. Match normalizado (cobre variações de case e hífen)
                 if (MODALIDADES_SCHEMA[normalized]) return MODALIDADES_SCHEMA[normalized];
@@ -11522,7 +11201,7 @@ textarea:focus {
 
             /** Texto do botão confirmar treino */
             confirmarBtn: function() {
-                return ModalidadeUI.t('confirmarBtn', '✓ Treinei');
+                return ModalidadeUI.t('confirmarBtn', '✓ Confirmar Treino');
             },
 
             /** Título da seção de selos/graus — usa nomenclatura do schema da modalidade ativa */
@@ -12242,7 +11921,7 @@ textarea:focus {
             var activeMods = (currentMods || '').split(',').map(function(s){ return s.trim(); }).filter(Boolean);
             var gradData   = modalidadesGrad || {};
             // Filtra modalidades que são aliases de outra — evita duplicatas no grid
-            // (ex: karate_adulto é alias de karate, não deve aparecer como card separado)
+            // (ex: jiu_jitsu é alias de bjj_adulto, não deve aparecer como card separado)
             var modsVisiveis = (MODALIDADES_CATALOG || []).filter(function(mod){ return mod.familia === 'karate' || mod.id === 'karate' || mod.id === 'karate_kyokushin'; });
             modsVisiveis.forEach(function(mod) {
                 var isChecked  = activeMods.indexOf(mod.id) !== -1;
@@ -12451,9 +12130,6 @@ textarea:focus {
                 throw new Error('Sessão expirada');
             }
             var body = Object.assign({}, payload || {}, { action: action });
-            // Sempre lê o dojoId mais recente (pode ter sido salvo após o login)
-            var _currentDojo = DOJO_ID || localStorage.getItem('dojoId') || '';
-            if (_currentDojo) body.dojoId = _currentDojo;
             if (token) body.token = token;
             var response = await fetch(SCRIPT_URL, { method: 'POST', body: JSON.stringify(body) });
             var data = await response.json();
@@ -12467,7 +12143,7 @@ textarea:focus {
 
         function getSessionToken() {
             try {
-                var session = JSON.parse(localStorage.getItem('dojoSession') || 'null');
+                var session = JSON.parse(localStorage.getItem('bjjSession') || 'null');
                 if (!session || !session.token) return null;
                 if (session.expiresAt && Date.now() > session.expiresAt) { clearSession(); return null; }
                 return session.token;
@@ -12475,7 +12151,7 @@ textarea:focus {
         }
 
         function setSessionToken(token) {
-            localStorage.setItem('dojoSession', JSON.stringify({ token: token, expiresAt: Date.now() + 86400000 }));
+            localStorage.setItem('bjjSession', JSON.stringify({ token: token, expiresAt: Date.now() + 86400000 }));
         }
 
         function clearSession() {
@@ -12488,7 +12164,7 @@ textarea:focus {
 
             localStorage.removeItem('bjjUser');
             localStorage.removeItem('bjjProfile');
-            localStorage.removeItem('dojoSession');
+            localStorage.removeItem('bjjSession');
             // Limpa avatar do usuário que saiu (chaves genéricas e por email)
             localStorage.removeItem('bjjAvatar');
             localStorage.removeItem('bjjAvatarFoto');
@@ -12596,7 +12272,7 @@ textarea:focus {
             showMessage('loginMessage', 'Conectando...', 'warning');
 
             try {
-                const r = await fetch(SCRIPT_URL, { method: 'POST', body: JSON.stringify({ action: 'login', email: email, password: password, dojoId: DOJO_ID }) });
+                const r = await fetch(SCRIPT_URL, { method: 'POST', body: JSON.stringify({ action: 'login', email: email, password: password }) });
                 const data = await r.json();
                 if (data.authenticated === true) {
                     // Verificar trial/bloqueio com dados já presentes na resposta do login
@@ -12610,24 +12286,9 @@ textarea:focus {
                         return;
                     }
                     if (data.trial && data.trial.modoTrial && data.trial.diasRestantes > 0) {
-                        // Admin ve banner só se tiver menos de 7 dias (urgente)
-                        // Aluno ve sempre
-                        var _isAdm = data.admin === true || data.role === 'admin';
-                        if (!_isAdm || data.trial.diasRestantes <= 7) {
-                            showTrialBanner(data.trial.diasRestantes, _isAdm);
-                        }
+                        showTrialBanner(data.trial.diasRestantes);
                     }
-                    if (data.token) { setSessionToken(data.token);
-                // Salvar e redirecionar para o dojo correto
-                if (data.dojoId && data.dojoId !== '') {
-                  localStorage.setItem('dojoId', data.dojoId);
-                  if (!DOJO_ID || DOJO_ID !== data.dojoId) {
-                    // Redirecionar com o dojoId correto na URL
-                    var newUrl = location.pathname + '?dojo=' + data.dojoId;
-                    window.location.replace(newUrl);
-                    return;
-                  }
-                } }
+                    if (data.token) { setSessionToken(data.token); }
                     var userData = Object.assign({}, data);
                     delete userData.token;
                     // Expande ultimoCheckinPorModalidade em chaves planas para fezCheckinHoje()
@@ -13008,7 +12669,7 @@ textarea:focus {
             { value: 'Amarela',  label: '🟡 Amarela (9º Kyu)' },
             { value: 'Laranja',  label: '🟠 Laranja (8º Kyu)' },
             { value: 'Verde',    label: '🟢 Verde (7º Kyu)' },
-            { value: 'Vermelha', label: '🔴 Vermelha (5º Kyu)' },
+            { value: 'Azul',     label: '🔵 Azul (6º Kyu)' },
             { value: 'Roxa',     label: '🟣 Roxa (5º Kyu)' },
             { value: 'Marrom',   label: '🟤 Marrom (4º Kyu)' },
             { value: 'Preta',    label: '⚫ Preta (1º–9º Dan)' }
@@ -13115,7 +12776,7 @@ textarea:focus {
         /**
          * Retorna a categoria etária de um atleta para uma modalidade específica.
          * @param {string} nascStr  - Data de nascimento YYYY-MM-DD
-         * @param {string} modId    - ID da modalidade (karate, karate_shotokan, karate_shubu_do, karate_infantil...)
+         * @param {string} modId    - ID da modalidade (bjj_adulto, judo, karate, muay_thai, kickboxing...)
          * @returns {object|null}   - Objeto da categoria ou null
          */
         function getCategoriaEtaria(nascStr, modId) {
@@ -13516,69 +13177,6 @@ textarea:focus {
             }
         }
 
-
-        // ── Logo CT Admin ──────────────────────────────────────────
-
-        function uploadLogoCtAdmin(event) {
-            var file = event.target.files[0];
-            if (!file) return;
-            if (file.size > 2 * 1024 * 1024) { alert('Arquivo muito grande. Maximo 2MB.'); return; }
-            var reader = new FileReader();
-            reader.onload = function(e) {
-                var url = e.target.result;
-                document.getElementById('admLogoImg').src = url;
-                var key = 'ctLogoUrl_' + (typeof DOJO_ID !== 'undefined' ? DOJO_ID : '');
-                localStorage.setItem(key, url);
-                // Atualiza logo no topo também
-                var topLogo = document.getElementById('appLogoImg');
-                if (topLogo) topLogo.src = url;
-            };
-            reader.readAsDataURL(file);
-        }
-
-        function resetLogoCtAdmin() {
-            var defaultLogo = 'https://levissilva83.github.io/img/logo-ct.png';
-            document.getElementById('admLogoImg').src = defaultLogo;
-            var key = 'ctLogoUrl_' + (typeof DOJO_ID !== 'undefined' ? DOJO_ID : '');
-            localStorage.removeItem(key);
-            var topLogo = document.getElementById('appLogoImg');
-            if (topLogo) topLogo.src = defaultLogo;
-        }
-
-        function loadLicencaInfo() {
-            if (!currentUser) return;
-            var dIdEl = document.getElementById('licDojoId');
-            if (dIdEl) dIdEl.textContent = (typeof DOJO_ID !== 'undefined' && DOJO_ID) ? DOJO_ID : '(nao identificado)';
-            var plEl = document.getElementById('licPlanoAtual');
-            // Try to get from CTs data
-            var ct = currentUser.ct || '';
-            if (plEl) plEl.textContent = ct || '-';
-            var modEl = document.getElementById('licModalidades');
-            if (modEl) modEl.textContent = (currentUser.modalidades || 'karate');
-        }
-
-
-        function sisSwitchTab(tab) {
-            ['sistema','assinante'].forEach(function(t) {
-                var panel = document.getElementById('sis-panel-' + t);
-                var btn   = document.getElementById('sisBtn' + t.charAt(0).toUpperCase() + t.slice(1));
-                if (panel) {
-                    // Usa display direto — mais confiável que class toggle
-                    panel.style.display = (t === tab) ? '' : 'none';
-                    panel.classList.toggle('active', t === tab);
-                }
-                if (btn) btn.classList.toggle('active', t === tab);
-            });
-            // Só admin pode abrir Central do Assinante
-            if (tab === 'assinante') {
-                if (!isAdmin()) { sisSwitchTab('sistema'); return; }
-                var mainEl = document.querySelector('.main');
-                if (mainEl) mainEl.scrollTop = 0;
-                setTimeout(function(){ asnIniciarSeNecessario(); asnCarregarNovidades(); }, 60);
-            }
-        }
-
-
         function handleLogout() {
             if (confirm('Sair da conta?')) {
                 clearSession();
@@ -13721,7 +13319,7 @@ textarea:focus {
                     var id = idRaw.toString().trim().toLowerCase().replace(/[\s\-]+/g, '_');
 
                     // IDs que NUNCA devem entrar no catálogo como entrada separada:
-                    // são aliases de modalidades estáticas já presentes (ex: karate_adulto → karate).
+                    // são aliases de modalidades estáticas já presentes (ex: jiu_jitsu → bjj_adulto).
                     // Manter as duas causaria duplicata visual e config de graduação quebrada.
                     // ── Karatê é a ÚNICA modalidade aceita ──────────────────────
                     // Bloqueia QUALQUER modalidade que não seja karate/karate_adulto.
@@ -13731,7 +13329,7 @@ textarea:focus {
                     var CATALOG_BLOCKED = { karate_adulto: true };
                     if (CATALOG_BLOCKED[id]) return;
 
-                    // Se o ModalidadeGuard já resolve este ID via alias (ex: karate_adulto → karate),
+                    // Se o ModalidadeGuard já resolve este ID via alias (ex: jiu_jitsu → bjj_adulto),
                     // NÃO cria schema dinâmico — o schema estático curado já é mais completo.
                     var jaResolvivel = typeof ModalidadeGuard !== 'undefined' && ModalidadeGuard.getSchema(id) !== null;
 
@@ -13765,7 +13363,7 @@ textarea:focus {
                             cor: cor, corDark: corDark, corLight: corLight, corRGB: corRGB,
                             gradient: 'linear-gradient(135deg,'+cor+' 0%,'+corLight+' 55%,'+corDark+' 100%)',
                             gradientBg: 'radial-gradient(ellipse at 20% 10%,rgba('+corRGB+',0.18) 0%,transparent 60%)',
-                            btnLabel: '✓ Treinei',
+                            btnLabel: '✓ Confirmar Treino de '+nome,
                             cardBg: 'linear-gradient(145deg,rgba('+corRGB+',0.12) 0%,rgba('+corRGB+',0.05) 100%)',
                             tag: nome.toUpperCase(), tagColor: cor,
                             ativo: mod.ativo !== false
@@ -13788,7 +13386,7 @@ textarea:focus {
                                 treino: 'Treino', aula: 'Aula', professor: 'Professor',
                                 aluno: 'Atleta', academia: 'Academia',
                                 faixa: labelF, faixas: labelF+'s', grau: labelG, graus: labelG+'s',
-                                confirmarBtn: '✓ Treinei',
+                                confirmarBtn: '✓ Confirmar Treino de '+nome,
                                 evolucaoTitulo: 'Minha Progressão',
                                 roadmapTitulo: icon+' Sistema de Graduação — '+nome,
                                 roadmapSub: 'Evolução em '+nome
@@ -14012,7 +13610,7 @@ textarea:focus {
          * _getHorariosHoje — lê horários do CT para um dado dia.
          *
          * O backend salva horariosPorDia em dois formatos possíveis:
-         *   1. Por modalidade: { "karate": { "qua": "07:00,19:00", "sab": "13:00" }, ... }
+         *   1. Por modalidade: { "bjj_adulto": { "qua": "07:00,19:00", "sab": "13:00" }, ... }
          *   2. Plano (legado): { "qua": "07:00", "_global": "19:00" }
          *   3. String global antiga: { "_global": "07:00" }
          *
@@ -14659,7 +14257,7 @@ textarea:focus {
         /**
          * Formata o label de graduação para exibição no ranking.
          * O backend retorna `faixa` como o ID/valor bruto armazenado no check-in,
-         * que pode ser 'Branca', 'Amarela', 'Laranja', 'Verde', 'Roxa', 'Marrom', 'Preta' (Karatê).
+         * que pode ser '1' (prajied Muay Thai), 'sem-cordao' (Capoeira), 'Azul' (BJJ), etc.
          * Esta função resolve o label legível para o usuário final.
          *
          * @param {string} modId  - ID da modalidade ativa
@@ -14888,14 +14486,15 @@ textarea:focus {
             'Branca':  { order: 0, emoji: '⚪', class: 'branca',  next: 'Amarela', minMonths: 0,  minTreinos: 0,   aulasGrau: 30 },
             'Amarela': { order: 1, emoji: '🟡', class: 'amarela', next: 'Laranja', minMonths: 3,  minTreinos: 30,  aulasGrau: 30 },
             'Laranja': { order: 2, emoji: '🟠', class: 'laranja', next: 'Verde',   minMonths: 3,  minTreinos: 60,  aulasGrau: 30 },
-            'Verde':   { order: 5, emoji: '🟢', class: 'verde',   next: 'Roxa',    minMonths: 12, minTreinos: 150, aulasGrau: 60 },
+            'Verde':   { order: 3, emoji: '🟢', class: 'verde',   next: 'Azul',    minMonths: 6,  minTreinos: 100, aulasGrau: 40 },
+            'Azul':    { order: 4, emoji: '🔵', class: 'azul',    next: 'Roxa',    minMonths: 6,  minTreinos: 150, aulasGrau: 40 },
             'Roxa':    { order: 5, emoji: '🟣', class: 'roxa',    next: 'Marrom',  minMonths: 6,  minTreinos: 200, aulasGrau: 40 },
             'Marrom':  { order: 6, emoji: '🟤', class: 'marrom',  next: 'Preta',   minMonths: 6,  minTreinos: 260, aulasGrau: 50 },
             'Preta':   { order: 7, emoji: '⚫', class: 'preta',   next: null,       minMonths: 12, minTreinos: 360, aulasGrau: 0  }
         };
         // Karatê — sistema WKF (mesma progressão para adultos e kids)
-        const BELT_ORDER = ['Branca','Amarela','Vermelha','Laranja','Verde','Roxa','Marrom','Preta'];
-        const BELT_ACCUMULATED = { 'Branca': 0, 'Amarela': 48, 'Vermelha': 96, 'Laranja': 144, 'Verde': 240, 'Roxa': 336, 'Marrom': 480, 'Preta': 720 };
+        const BELT_ORDER = ['Branca','Amarela','Laranja','Verde','Azul','Roxa','Marrom','Preta'];
+        const BELT_ACCUMULATED = { 'Branca': 0, 'Amarela': 30, 'Laranja': 60, 'Verde': 100, 'Azul': 150, 'Roxa': 200, 'Marrom': 260, 'Preta': 360 };
         const BELT_CONFIG_KIDS  = BELT_CONFIG; // Karatê: mesmo sistema para kids e adultos
         const BELT_ORDER_KIDS   = BELT_ORDER;
 
@@ -15253,7 +14852,7 @@ textarea:focus {
 
         var FAIXA_TO_IBJJF = {
             'Branca':'branca','Amarela':'amarela','Laranja':'laranja','Verde':'verde',
-            'Vermelha':'vermelha','Roxa':'roxa','Marrom':'marrom','Preta':'preta'
+            'Azul':'azul','Roxa':'roxa','Marrom':'marrom','Preta':'preta','Vermelha':'vermelha'
         };
 
         var IBJJF_BELTS_KIDS = [
@@ -15274,7 +14873,7 @@ textarea:focus {
 
         var FAIXA_TO_IBJJF_KIDS = {
             'Branca':'branca','Amarela':'amarela','Laranja':'laranja','Verde':'verde',
-            'Vermelha':'vermelha','Roxa':'roxa','Marrom':'marrom','Preta':'preta'
+            'Azul':'azul','Roxa':'roxa','Marrom':'marrom','Preta':'preta'
         };
 
         function getIBJJFBelts() { return _isKidsMode ? IBJJF_BELTS_KIDS : IBJJF_BELTS; }
@@ -15325,35 +14924,35 @@ textarea:focus {
                 if (state === 'completed' || state === 'current') completedNodes++;
 
                 var node = document.createElement('div');
-                node.className = 'roadmap-node ' + state;
+                node.className = 'ibjjf-node ' + state;
 
-                var h = '<div class="roadmap-node-inner">';
-                h += '<div class="roadmap-belt-band ' + belt.cls + '"></div>';
-                h += '<div class="roadmap-belt-info">';
-                h += '<div class="roadmap-belt-name">' + belt.name + '</div>';
+                var h = '<div class="ibjjf-node-inner">';
+                h += '<div class="ibjjf-belt-band ' + belt.cls + '"></div>';
+                h += '<div class="ibjjf-belt-info">';
+                h += '<div class="ibjjf-belt-name">' + belt.name + '</div>';
 
                 var meta = [];
                 if (belt.age) meta.push('Idade: ' + belt.age);
                 if (belt.minMonths > 0) meta.push('min ' + belt.minMonths + ' meses');
                 if (belt.minTreinos > 0) meta.push(belt.minTreinos + ' treinos');
-                h += '<div class="roadmap-belt-meta">' + meta.join(' · ') + '</div>';
+                h += '<div class="ibjjf-belt-meta">' + meta.join(' · ') + '</div>';
                 h += '</div>';
 
-                h += '<div class="roadmap-belt-badges">';
+                h += '<div class="ibjjf-belt-badges">';
                 if (state === 'current') {
                     var maxG = belt.graus || 4;
                     if (maxG > 0) {
-                        h += '<div class="roadmap-grau-dots">';
+                        h += '<div class="ibjjf-grau-dots">';
                         for (var g = 0; g < maxG; g++) {
-                            h += '<div class="roadmap-grau-dot' + (g < grauAtual ? ' filled' : '') + '"></div>';
+                            h += '<div class="ibjjf-grau-dot' + (g < grauAtual ? ' filled' : '') + '"></div>';
                         }
                         h += '</div>';
                     }
-                    h += '<div class="roadmap-status-tag here" style="margin-left:8px">VOCÊ</div>';
+                    h += '<div class="ibjjf-status-tag here" style="margin-left:8px">VOCÊ</div>';
                 } else if (state === 'next') {
-                    h += '<div class="roadmap-status-tag goal">META</div>';
+                    h += '<div class="ibjjf-status-tag goal">META</div>';
                 } else if (state === 'completed') {
-                    h += '<div class="roadmap-status-tag done">✓</div>';
+                    h += '<div class="ibjjf-status-tag done">✓</div>';
                 }
                 h += '</div></div>';
 
@@ -15861,7 +15460,7 @@ textarea:focus {
             }
             // Fallback for common BJJ belts
             var DEFAULT_EMOJI = { 'Branca':'⬜','Cinza':'🩶','Amarela':'🟨','Laranja':'🟧',
-                'Verde':'🟩','Roxa':'🟪','Marrom':'🟫','Preta':'⬛' };
+                'Verde':'🟩','Azul':'🟦','Roxa':'🟪','Marrom':'🟫','Preta':'⬛' };
 
             var html = '';
             for (var i = 0; i < events.length; i++) {
@@ -16367,7 +15966,7 @@ textarea:focus {
             try {
                 // modId sempre enviado — nunca omitir para evitar registro legado
                 var payload = { data: input.value, modId: modId };
-                var result = await secureFetch('setMyInicioKarate', payload);
+                var result = await secureFetch('setMyInicioBJJ', payload);
                 if (result.success) {
                     loadMyGraduacoes();
                 } else {
@@ -16415,7 +16014,7 @@ textarea:focus {
         function renderEvoTimeline(container, events) {
             var FAIXA_EMOJI = {
                 'Branca':'⬜','Cinza':'🩶','Amarela':'🟨','Laranja':'🟧',
-                'Verde':'🟩','Roxa':'🟪','Marrom':'🟫','Preta':'⬛'
+                'Verde':'🟩','Azul':'🟦','Roxa':'🟪','Marrom':'🟫','Preta':'⬛'
             };
             var MESES = ['Janeiro','Fevereiro','Março','Abril','Maio','Junho','Julho','Agosto','Setembro','Outubro','Novembro','Dezembro'];
 
@@ -17589,7 +17188,7 @@ textarea:focus {
             var quote = allQuotes[Math.floor(Math.random() * allQuotes.length)];
 
             // Belt emojis
-            var beltEmoji = { 'Branca': '⚪', 'Amarela': '🟡', 'Vermelha': '🔴', 'Laranja': '🟠', 'Verde': '🟢', 'Roxa': '🟣', 'Marrom': '🟤', 'Preta': '⚫' };
+            var beltEmoji = { 'Branca': '⚪', 'Azul': '🔵', 'Roxa': '🟣', 'Marrom': '🟤', 'Preta': '⚫' };
 
             showBirthdayCelebration(currentUser.name, 0, 0, faixa, beltEmoji[faixa] || '🥋', msg, quote);
         }
@@ -18787,7 +18386,7 @@ textarea:focus {
             if (tabName === 'adm-presenca') initPresencaList();
             if (tabName === 'adm-campeonato') initCampAdmin();
             if (tabName === 'adm-sistema') {
-                loadModulesConfig(); loadSystemHealth(); loadAdminProfile(); sisSwitchTab('sistema');
+                loadModulesConfig(); loadSystemHealth(); loadAdminProfile();
                 loadGradConfig(); renderGradSystemAdmin(); loadCTScheduleAdmin(); initAdmAulaForm();
                 loadAdminTreinos(); loadQRCodes();
                 (async function() {
@@ -19716,7 +19315,7 @@ textarea:focus {
             // Restaura o critério salvo desta modalidade antes de renderizar
             var ct      = (document.getElementById('gradConfigCT')||{}).value||'Padrão';
             var saved   = _gradModConfigs[modId+'::'+ct] || _gradModConfigs[modId+'::Padrão'] || null;
-            // CORREÇÃO: usa ModalidadeGuard.getSchema() para resolver aliases (ex: karate_adulto → karate)
+            // CORREÇÃO: usa ModalidadeGuard.getSchema() para resolver aliases (ex: jiu_jitsu → bjj_adulto)
             var schema  = (typeof ModalidadeGuard !== 'undefined') ? ModalidadeGuard.getSchema(modId) : null;
             var hasGrad = schema && schema.graduacao && schema.graduacao.hasGraduacao;
             var tipoToSet = saved ? saved.tipo : (hasGrad ? 'aulas' : 'nenhum');
@@ -19732,7 +19331,7 @@ textarea:focus {
             var cfg = _gradConfigs.find(function(c){return c.ct===ct;}) ||
                       _gradConfigs.find(function(c){return c.ct==='Padrão';}) ||
                       {branca:30,azul:78,roxa:108,marrom:130,kids_cinza:20,kids_amarela:25,kids_laranja:30,kids_verde:35};
-            var keys=['Branca','Amarela','Laranja','Verde','Roxa','Marrom','Preta'];
+            var keys=['Branca','Azul','Roxa','Marrom','KidsCinza','KidsAmarela','KidsLaranja','KidsVerde'];
             var vals=[cfg.branca||30,cfg.azul||78,cfg.roxa||108,cfg.marrom||130,
                       cfg.kids_cinza||20,cfg.kids_amarela||25,cfg.kids_laranja||30,cfg.kids_verde||35];
             keys.forEach(function(k,i){ var el=document.getElementById('gradCfg'+k); if(el) el.value=vals[i]; });
@@ -20327,7 +19926,7 @@ textarea:focus {
                 { q:'O que é "Hara Hachi Bu" como princípio de treinamento?', opts:['Treinar até 80% da capacidade para manter consistência e evitar lesões','Técnica de respiração','Nome de kata','Filosofia de competição'], c:0 },
                 { q:'Quais as cinco regras do Dojo-Kun do Shotokan?', opts:['Respeito, honra, poder, velocidade, coragem','Caráter, sinceridade, esforço, etiqueta, autocontrole','Força, velocidade, técnica, resistência, espírito','Obediência, disciplina, força, técnica, respeito'], c:1 }
             ],
-            'Amarela': [
+            'Azul': [
                 { q:'O que é "Kata Bassai-Dai"?', opts:['Kata simples para iniciantes','Kata intermediário-avançado do Shotokan que representa "penetrar uma fortaleza"','Kata apenas para competição','Kata exclusivo do Goju-Ryu'], c:1 },
                 { q:'O que é "Kanku-Dai"?', opts:['Kata básico','Kata avançado — contemplar o céu; um dos mais longos do Shotokan','Kata de demonstração exclusivo','Nome de posição'], c:1 },
                 { q:'Quantas pontuações existem no kumite WKF e quais são?', opts:['2: Ippon (1) e Waza-ari (0.5)','3: Ippon (3 pts), Waza-ari (2 pts), Yuko (1 pt)','1: Ippon (vence imediatamente)','4: Ippon, Waza-ari, Yuko, Vantagem'], c:1 },
@@ -21636,7 +21235,7 @@ textarea:focus {
             var el = document.getElementById('ibjjfList');
             if (!el) return;
             try {
-                var data = await secureFetch('getAtualizacoes', {});
+                var data = await secureFetch('getIBJJFUpdates', {});
                 if (!data.success) return;
                 _ibjjfUpdates = data.updates || [];
 
@@ -21682,10 +21281,10 @@ textarea:focus {
                 if (isNew && idx === 0) {
                     h += '<span style="font-size:10px;font-weight:800;color:#f87171;white-space:nowrap;margin-right:6px;">Clique para ler →</span>';
                 }
-                h += '<span id="roadmap-arrow-' + u.id + '" style="font-size:14px;color:var(--text-3);transition:transform 0.2s;">▼</span>';
+                h += '<span id="ibjjf-arrow-' + u.id + '" style="font-size:14px;color:var(--text-3);transition:transform 0.2s;">▼</span>';
                 h += '</div>';
                 // Conteúdo (colapsável)
-                h += '<div id="roadmap-body-' + u.id + '" style="display:none;padding:0 14px 14px;border-top:1px solid var(--border);font-size:13px;color:var(--text-2);line-height:1.7;white-space:pre-wrap;">' + escapeHtml(u.conteudo) + '</div>';
+                h += '<div id="ibjjf-body-' + u.id + '" style="display:none;padding:0 14px 14px;border-top:1px solid var(--border);font-size:13px;color:var(--text-2);line-height:1.7;white-space:pre-wrap;">' + escapeHtml(u.conteudo) + '</div>';
                 h += '</div>';
             });
             el.innerHTML = h;
@@ -21695,8 +21294,8 @@ textarea:focus {
         }
 
         function toggleIBJJF(id) {
-            var body  = document.getElementById('roadmap-body-' + id);
-            var arrow = document.getElementById('roadmap-arrow-' + id);
+            var body  = document.getElementById('ibjjf-body-' + id);
+            var arrow = document.getElementById('ibjjf-arrow-' + id);
             if (!body) return;
             var open = body.style.display !== 'none';
             body.style.display  = open ? 'none' : 'block';
@@ -21918,7 +21517,7 @@ textarea:focus {
         // CONTEÚDO PROVA PRÁTICA POR FAIXA (30 itens cada)
         // ═══════════════════════════════════════════════════
         var PROVA_PRATICA = {
-            'Amarela': [
+            'Azul': [
                 // QUEDAS (3)
                 { cat:'Quedas', t:'Single Leg' },
                 { cat:'Quedas', t:'Double Leg' },
@@ -22077,9 +21676,9 @@ textarea:focus {
         var _teoricaState = { started: false, current: 0, score: 0, answers: [], questions: [] };
 
         function getProxFaixa() {
-            if (!currentUser) return 'Amarela';
-            var next = { 'Branca':'Amarela', 'Amarela':'Vermelha', 'Vermelha':'Laranja', 'Laranja':'Verde', 'Verde':'Roxa', 'Roxa':'Marrom', 'Marrom':'Preta' };
-            return next[currentUser.faixa] || 'Amarela';
+            if (!currentUser) return 'Azul';
+            var next = { 'Branca':'Azul', 'Azul':'Roxa', 'Roxa':'Marrom', 'Marrom':'Preta' };
+            return next[currentUser.faixa] || 'Azul';
         }
 
         function loadTeorica() {
@@ -22435,7 +22034,7 @@ textarea:focus {
         }
 
         function onExameConfigFaixaChange() {
-            var faixa = (document.getElementById('exameConfigFaixa') || {}).value || 'Amarela';
+            var faixa = (document.getElementById('exameConfigFaixa') || {}).value || 'Azul';
             var items = PROVA_PRATICA[faixa];
             var container = document.getElementById('exameConfigCats');
             if (!container || !items) return;
@@ -22500,7 +22099,7 @@ textarea:focus {
         }
 
         async function saveExameConfig() {
-            var faixa = (document.getElementById('exameConfigFaixa') || {}).value || 'Amarela';
+            var faixa = (document.getElementById('exameConfigFaixa') || {}).value || 'Azul';
             var inputs = document.querySelectorAll('.exame-cfg-input');
             var configs = [];
             inputs.forEach(function(inp) {
@@ -23236,10 +22835,7 @@ textarea:focus {
                 }
                 // Exibir banner de trial se ativo e não bloqueado
                 if (data.modoTrial && data.diasRestantes !== null && data.diasRestantes > 0) {
-                    var _isAdm2 = (typeof currentUser !== 'undefined' && currentUser && (currentUser.admin === true || currentUser.role === 'admin'));
-                    if (!_isAdm2 || data.diasRestantes <= 7) {
-                        showTrialBanner(data.diasRestantes, _isAdm2);
-                    }
+                    showTrialBanner(data.diasRestantes);
                 }
                 return false;
             } catch(e) {
@@ -23264,7 +22860,7 @@ textarea:focus {
             }
             // Atualiza link WhatsApp com número do backend
             if (waLink && data.suporteWhatsApp) {
-                waLink.href = 'https://wa.me/' + data.suporteWhatsApp + '?text=Ol%C3%A1%2C%20gostaria%20de%20contratar%20o%20Dojo Systems';
+                waLink.href = 'https://wa.me/' + data.suporteWhatsApp + '?text=Ol%C3%A1%2C%20gostaria%20de%20contratar%20o%20IDESystems';
             }
             overlay.style.display = 'flex';
             ['appScreen','adminScreen','loginScreen','bottomNav','adminNav'].forEach(function(id) {
@@ -23273,42 +22869,17 @@ textarea:focus {
             });
         }
 
-        function abrirAbaAssinatura() {
-            try {
-                var btn = document.querySelector('[onclick*="adm-sistema"]');
-                if (btn) btn.click();
-                setTimeout(function() {
-                    if (typeof sisSwitchTab === 'function') sisSwitchTab('assinante');
-                }, 300);
-            } catch(e) {}
-        }
-
-        function showTrialBanner(diasRestantes, isAdmin) {
+        function showTrialBanner(diasRestantes) {
             var existing = document.getElementById('trialBanner');
             if (existing) existing.remove();
-            if (isAdmin) {
-                // Admin: banner discreto no topo — só aparece quando urgente (<= 7 dias)
-                var cor = diasRestantes <= 3 ? 'rgba(248,113,113,0.15)' : 'rgba(251,191,36,0.12)';
-                var borderCol = diasRestantes <= 3 ? '#f87171' : '#fbbf24';
-                var banner = document.createElement('div');
-                banner.id = 'trialBanner';
-                var headerH = (document.querySelector('.app-header') || {}).offsetHeight || 56;
-                banner.style.cssText = 'position:fixed;top:' + headerH + 'px;left:0;right:0;z-index:900;' +
-                    'background:' + cor + ';border-bottom:2px solid ' + borderCol + ';' +
-                    'color:' + borderCol + ';text-align:center;padding:4px 12px;font-size:10px;font-weight:700;';
-                banner.innerHTML = '&#9203; Trial: ' + diasRestantes + ' dia' + (diasRestantes !== 1 ? 's' : '') +
-                    ' &nbsp;|&nbsp; <span onclick="abrirAbaAssinatura()" style="cursor:pointer;text-decoration:underline;">Ver assinatura</span>';
-                document.body.prepend(banner);
-            } else {
-                // Aluno: banner colorido normal
-                var cor = diasRestantes <= 3 ? '#f87171' : diasRestantes <= 7 ? '#fbbf24' : '#C9A23A';
-                var banner = document.createElement('div');
-                banner.id = 'trialBanner';
-                var headerH = (document.querySelector('.app-header') || {}).offsetHeight || 56;
-                banner.style.cssText = 'position:fixed;top:' + headerH + 'px;left:0;right:0;z-index:900;background:' + cor + ';color:#000;text-align:center;padding:5px 12px;font-size:11px;font-weight:800;';
-                banner.textContent = 'Periodo de teste: ' + diasRestantes + ' dia' + (diasRestantes !== 1 ? 's' : '') + ' restante' + (diasRestantes !== 1 ? 's' : '');
-                document.body.prepend(banner);
-            }
+            var cor = diasRestantes <= 3 ? '#f87171' : diasRestantes <= 7 ? '#fbbf24' : '#C9A23A';
+            var banner = document.createElement('div');
+            banner.id  = 'trialBanner';
+            // Usa variável CSS do header se disponível, fallback 56px
+            var headerH = (document.querySelector('.app-header') || {}).offsetHeight || 56;
+            banner.style.cssText = 'position:fixed;top:' + headerH + 'px;left:0;right:0;z-index:900;background:' + cor + ';color:#000;text-align:center;padding:5px 12px;font-size:11px;font-weight:800;';
+            banner.textContent = '⏳ Período de teste: ' + diasRestantes + ' dia' + (diasRestantes !== 1 ? 's' : '') + ' restante' + (diasRestantes !== 1 ? 's' : '');
+            document.body.prepend(banner);
         }
 
         async function loadSuperAdminTrialConfig() {
@@ -25191,7 +24762,7 @@ textarea:focus {
             var sel = document.getElementById('admExamTecFaixa');
             var ta  = document.getElementById('admExamTecnicas');
             if (!sel || !ta) return;
-            var faixa = sel.value || 'Amarela';
+            var faixa = sel.value || 'Azul';
             if (_examTecCache[faixa] !== undefined) { ta.value = _examTecCache[faixa]; return; }
             ta.value = 'Carregando...';
             try {
@@ -25210,7 +24781,7 @@ textarea:focus {
             var ta  = document.getElementById('admExamTecnicas');
             var msg = document.getElementById('admExamTecMsg');
             if (!sel || !ta || !msg) return;
-            var faixa    = sel.value || 'Amarela';
+            var faixa    = sel.value || 'Azul';
             var tecnicas = ta.value.trim();
             _examTecCache[faixa] = tecnicas;
             msg.style.color = 'var(--adm-text-3)'; msg.textContent = 'Salvando...';
@@ -25462,7 +25033,7 @@ textarea:focus {
                     badge.style.background = '';
                 }
 
-                var faixaEmoji = { 'Branca':'⚪','Amarela':'🟡','Vermelha':'🔴','Laranja':'🟠','Verde':'🟢','Roxa':'🟣','Marrom':'🟤','Preta':'⚫' };
+                var faixaEmoji = { 'Branca':'⚪','Azul':'🔵','Roxa':'🟣','Marrom':'🟤','Preta':'⚫' };
 
                 // ── PRONTOS ─────────────────────────────────────────
                 if (prontos.length === 0) {
@@ -25575,7 +25146,7 @@ textarea:focus {
                 try { sessionStorage.setItem(storageKey, '1'); } catch(e) {}
 
                 // Monta toast/banner suave
-                var faixaEmoji = { 'Branca':'⚪','Amarela':'🟡','Vermelha':'🔴','Laranja':'🟠','Verde':'🟢','Roxa':'🟣','Marrom':'🟤','Preta':'⚫' };
+                var faixaEmoji = { 'Branca':'⚪','Azul':'🔵','Roxa':'🟣','Marrom':'🟤','Preta':'⚫' };
                 var names = others.map(function(b) {
                     return (faixaEmoji[b.faixa] || '🥋') + ' ' + b.nome.split(' ')[0] + ' (' + b.ct + ')';
                 }).join(' · ');
@@ -25759,7 +25330,8 @@ textarea:focus {
                 faixa_cintura: [
                     {id:'Branca',label:'Branca',emoji:'⚪',cor:'#e8e8e8',cssClass:'branca',next:'Amarela',ordemProgresso:1},
                     {id:'Amarela',label:'Amarela',emoji:'🟡',cor:'#fdd835',cssClass:'amarela',next:'Verde',ordemProgresso:2},
-                    {id:'Verde',label:'Verde',emoji:'🟢',cor:'#2e7d32',cssClass:'verde',next:'Roxa',ordemProgresso:5},
+                    {id:'Verde',label:'Verde',emoji:'🟢',cor:'#2e7d32',cssClass:'verde',next:'Azul',ordemProgresso:3},
+                    {id:'Azul',label:'Azul',emoji:'🔵',cor:'#1565c0',cssClass:'azul',next:'Vermelha',ordemProgresso:4},
                     {id:'Vermelha',label:'Vermelha',emoji:'🔴',cor:'#c62828',cssClass:'vermelha',next:'Preta',ordemProgresso:5},
                     {id:'Preta',label:'Preta',emoji:'⚫',cor:'#1a1a1a',cssClass:'preta',next:null,ordemProgresso:6}
                 ],
@@ -25782,7 +25354,7 @@ textarea:focus {
                 corRGB: corRGB,
                 gradient: 'linear-gradient(135deg, '+cor+' 0%, #'+[Math.min(255,r+80),Math.min(255,g+80),Math.min(255,b+80)].map(function(x){return ('0'+x.toString(16)).slice(-2);}).join('')+' 55%, '+corDark+' 100%)',
                 gradientBg: 'radial-gradient(ellipse at 20% 10%, rgba('+corRGB+',0.18) 0%, transparent 60%)',
-                btnLabel: '✓ Treinei',
+                btnLabel: '✓ Confirmar Treino de '+nome,
                 cardBg: 'linear-gradient(145deg, rgba('+corRGB+',0.12) 0%, rgba('+corRGB+',0.05) 100%)',
                 tag: nome.toUpperCase(), tagColor: cor
             };
@@ -25803,7 +25375,7 @@ textarea:focus {
                     treino: 'Treino', aula: 'Aula', professor: 'Professor',
                     aluno: 'Atleta', academia: 'Academia',
                     faixa: labelF, faixas: labelF+'s', grau: labelG, graus: labelG+'s',
-                    confirmarBtn: '✓ Treinei',
+                    confirmarBtn: '✓ Confirmar Treino de '+nome,
                     evolucaoTitulo: 'Minha Progressão',
                     roadmapTitulo: icon+' Sistema de Graduação — '+nome,
                     roadmapSub: 'Evolução em '+nome
@@ -26617,7 +26189,7 @@ textarea:focus {
                     var gp  = mg[mp ? mp.trim() : ''];
                     var rawNivel = (gp && (gp.nivel || gp.faixa)) ? (gp.nivel || gp.faixa) : (s.faixa || '');
                     var nivelLabel = rawNivel;
-                    if (false) { // não utilizado
+                    if (false) { // muay_thai removido
                         // Muay Thai: resolve label do grau
                         var _schema = null;
                         var _faixas = (_schema && _schema.graduacao.faixas) || [];
@@ -26754,7 +26326,7 @@ textarea:focus {
                 var _gp  = _mg[_mp ? _mp.trim() : ''];
                 var _nivelRaw = (_gp && (_gp.nivel || _gp.faixa)) ? (_gp.nivel || _gp.faixa) : '';
                 var _nivelLabel = _nivelRaw;
-                if (false) { // não utilizado
+                if (false) { // muay_thai removido
                     var _schema = null;
                     var _faixas = (_schema && _schema.graduacao.faixas) || [];
                     var _gObj   = _faixas.find(function(f){ return f.id === _nivelRaw || String(f.grau) === _nivelRaw; });
@@ -28060,7 +27632,7 @@ textarea:focus {
     </div>
 
     <!-- ══════════════════════════════════════════════════════
-         i18n — Dojo Systems Multilanguage Engine v1.0
+         i18n — IDESystems Multilanguage Engine v1.0
          Idiomas: PT-BR · EN · ES
     ═══════════════════════════════════════════════════════ -->
     <script>
@@ -28833,7 +28405,7 @@ textarea:focus {
             chip.className = 'foto-aluno-chip' + (selecionado ? ' selected' : '');
             chip.setAttribute('data-email', email);
 
-            var corFaixa = { 'Branca':'#F0EAD6','Amarela':'#FBBF24','Vermelha':'#EF4444','Laranja':'#F97316','Verde':'#16A34A','Roxa':'#7C3AED','Marrom':'#92400E','Preta':'#1F2937' };
+            var corFaixa = { 'Branca':'#F0EAD6','Cinza':'#9CA3AF','Azul':'#3B82F6','Roxa':'#7C3AED','Marrom':'#92400E','Preta':'#1F2937' };
             var cor = corFaixa[faixa] || '#888';
 
             var avatarHtml = avatarUrl && avatarUrl.length > 50
