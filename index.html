@@ -25491,7 +25491,11 @@ textarea:focus {
 
             var schedule = ctScheduleCache[ctName] || {};
             var hpd      = (typeof ctObj === 'object' && ctObj.horariosPorDia) ? ctObj.horariosPorDia : {};
-            var catalog  = MODALIDADES_CATALOG || [];
+            // ── Filtra catálogo pelas modalidades atribuídas ao usuário ──
+            var _allowedIds = (userModalidades && userModalidades.length > 0)
+                ? userModalidades
+                : (MODALIDADES_CATALOG || []).map(function(m){ return m.id; });
+            var catalog  = (MODALIDADES_CATALOG || []).filter(function(m){ return _allowedIds.indexOf(m.id) !== -1; });
 
             // ── Determina quais modalidades este CT usa ──────────────────
             // Se já há seleção salva, usa ela. Caso contrário inicializa
@@ -25499,7 +25503,11 @@ textarea:focus {
             var hpdModKeys = Object.keys(hpd).filter(function(k){
                 return typeof hpd[k] === 'object' && !Array.isArray(hpd[k]);
             });
-            if (!_ctModsSelected[ctName] || _ctModsSelected[ctName].length === 0) {
+            // Reinicializa se vazio OU se a seleção contém ids fora das modalidades permitidas
+            var _storedSel = _ctModsSelected[ctName] || [];
+            var _needsInit = _storedSel.length === 0 ||
+                _storedSel.some(function(id){ return _allowedIds.indexOf(id) === -1; });
+            if (_needsInit) {
                 var initMods = [];
                 hpdModKeys.forEach(function(k) {
                     var found = catalog.find(function(m){ return m.id === k; });
@@ -25627,7 +25635,10 @@ textarea:focus {
         /* Modal para selecionar quais modalidades o CT usa */
         function openCTModModal(encCt) {
             var ctName = decodeURIComponent(encCt);
-            var catalog = (MODALIDADES_CATALOG || []).filter(function(m){ return m.id === 'karate'; });
+            var _allowedMod = (userModalidades && userModalidades.length > 0)
+                ? userModalidades
+                : (MODALIDADES_CATALOG || []).map(function(m){ return m.id; });
+            var catalog = (MODALIDADES_CATALOG || []).filter(function(m){ return _allowedMod.indexOf(m.id) !== -1; });
             var selected = _ctModsSelected[ctName] || [];
 
             var overlay = document.createElement('div');
